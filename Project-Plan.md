@@ -9,7 +9,7 @@ and Willem van Schaik2,4*
 
 ## Software and time estimates
 
-| Step     |  Software     |  Input Data | Output Data   |   Time   |
+|Step|Software|Input Data|Output Data|Time|
 |:--------:|:-------------:|:-----------:|:-------------:|:--------:|
 
 |Genome Assembly|Canu|DNA (PacBIO)|Assembled genome|4.5 h (1 core)|
