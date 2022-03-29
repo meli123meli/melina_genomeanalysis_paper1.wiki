@@ -6,7 +6,7 @@ project goal
 | Step     |  Software     |  Input Data | Output Data   |   Time   |
 |:--------:|:-------------:|:-----------:|:-------------:|:--------:|
 
-Genome Assembly	|Canu	|DNA (PacBIO)	|Assembled genome	|4.5 h (1 core)
+|Genome Assembly	|Canu	|DNA (PacBIO)	|Assembled genome	|4.5 h (1 core)|
 Assembly Evaluation	Quast/
 Mummerplot	Assembled Genome	Result	15 min (1 core)/5 min (1 core)
 Structural and functional annotation	Prokka	Contigs	Annotated genome	5 min (1 core)
