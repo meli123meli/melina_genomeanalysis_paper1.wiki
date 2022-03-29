@@ -23,6 +23,9 @@ The goal of this project is to assemble the provided DNA reads of the bacterium 
 
 The time plan is based on the milestones and suggestions from the student manual of this course. The most time consuming steps are the genome assembly and the run of htseq. 
 
+![grafik](https://user-images.githubusercontent.com/98013948/160607306-42b0a9fd-29b7-42a3-99d7-2d77972c9997.png)
+
+
 
 
 
