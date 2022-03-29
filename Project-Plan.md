@@ -2,15 +2,13 @@ answered questions inserted here (not necessary to add them all, rather for us)
 plus add excel time plan file
 
 ## Project goal
-This project is based on paper 1 of the course Genome Analysis, "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum"
-Xinglin Zhang1,2, Vincent de Maat2, Ana M. Guzmán Prieto2, Tomasz K. Prajsnar3, Jumamurat R. Bayjanov2,
-Mark de Been2, Malbert R. C. Rogers2, Marc J. M. Bonten2, Stéphane Mesnage3, Rob J. L. Willems2
-and Willem van Schaik2,4*
+This project is based on paper 1 of the course Genome Analysis, "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum" by Xinglin Zhang1,2, Vincent de Maat2, Ana M. Guzmán Prieto2, Tomasz K. Prajsnar3, Jumamurat R. Bayjanov2, Mark de Been2, Malbert R. C. Rogers2, Marc J. M. Bonten2, Stéphane Mesnage3, Rob J. L. Willems2 and Willem van Schaik2,4*
+
 
 ## Software and time estimates
 
 |Step|Software|Input Data|Output Data|Time|
-|:--------:|:-------------:|:-----------:|:-------------:|:--------:|
+|:--:|:------:|:--------:|:---------:|:--:|
 
 |Genome Assembly|Canu|DNA (PacBIO)|Assembled genome|4.5 h (1 core)|
 Assembly Evaluation	Quast/
