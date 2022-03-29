@@ -27,4 +27,4 @@ The time plan is based on the milestones and suggestions from the student manual
 
 
 ## Data management plan
-
+For organizing my files, I will follow a similar structure as suggested in the student manual. I will keep my raw data in a separate folder, and also create folders for the used code and results. I will likely add the data to the folder names, maybe also add descriptive files into the respective folders where I summarize information about the data. 
