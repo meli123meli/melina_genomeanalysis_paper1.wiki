@@ -15,8 +15,8 @@ The goal of this project is to assemble the provided DNA reads of the bacterium 
 |Reads Pre-processing (Trimming)                 |Trimmomatic        |DNA (PacBIO)    |trimmed DNA (PacBio) |50 min per file|
 |Reads Pre-processing (Quality Check After)	          |FastQC             |Trimmed DNA (PacBio)|HTML file with quality (download, view locally)       |15min|
 |RNA Sequence Alignment	  |BWA for mapping	              |Assembled DNA, RNA data |Alignment result	|30 min (paired-end reads, 1 core), 15 min (single reads, 1 core)|
-|Differential Expression Analysis |HtSeq      |Alignment result (with mapped RNA)       |RNA counts    | time?|
-|Differential Expression Analysis |Deseq2 (R) (and HTSeq, not R)	|RNA counts	|R plot, Differential expression          |2-7h (Paired-end reads)
+|Differential Expression Analysis |HtSeq      |Alignment result (with mapped RNA)       |RNA counts    | 2-7h (Paired-end reads)|
+|Differential Expression Analysis |Deseq2 (R) (and HTSeq, not R)	|RNA counts	|R plot, Differential expression          |varies|
 
 
 ## Time plan
