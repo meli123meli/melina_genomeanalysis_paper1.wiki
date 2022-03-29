@@ -9,11 +9,11 @@ The goal is to assemble the genome of the bacterium _Enterococcus faecium_ strai
 |:-----------------------:|:-----------------:|:--------------:|:---------------:|:-----------:|
 |Genome Assembly          |Canu               |DNA (PacBIO)    |Assembled genome |4.5 h (1 core)|
 |Assembly Evaluation      |Quast/Mummerplot   |Assembled Genome	|Result	         |15 min (1 core)/5 min (1 core)|
-|Structural and functional annotation	|Prokka	|Contigs       |Annotated genome	|5 min (1 core)|
-|Synteny Comparison	  |Blastn and Act for result	       |Annotated genome	|Alignment result | little time|	
-|Quality Check            |FastQC	      |DNA (PacBIO)    |Result           |15min|
+|Structural and functional annotation	|Prokka	|Contigs       |Annotated genome file	|5 min (1 core)|
+|Synteny Comparison	  |Blastn and Act for result	       |Assembled annotated genome file	|Alignment result | little time|	
+|Quality Check            |FastQC	      |DNA (PacBIO)    |HTML file with quality (download, view locally)           |15min|
 |Trimming                 |Trimmomatic        |DNA (PacBIO)    |trimmed DNA (PacBio) |50 min per file|
-|Quality Check	          |FastQC             |Trimmed DNA (PacBio)|Result       |15min|
+|Quality Check	          |FastQC             |Trimmed DNA (PacBio)|HTML file with quality (download, view locally)       |15min|
 |RNA Sequence Alignment	  |BWA	              |Assembled DNA, RNA data |Alignment result	|30 min (paired-end reads, 1 core)|
-|Differential Expression Analysis |HtSeq      |RNA data	       |Visualization    | time?|
-|Differential Expression Analysis |Deseq2	|RNA data	|R plot          |2-7h (Paired-end reads)
+|Differential Expression Analysis |HtSeq      |Alignment result (with mapped RNA)       |RNA counts    | time?|
+|Differential Expression Analysis |Deseq2 (R) (and HTSeq, not R)	|RNA counts	|R plot, Differential expression          |2-7h (Paired-end reads)
