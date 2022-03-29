@@ -1,6 +1,6 @@
 ## Project goal
 This project is based on paper 1 of the course Genome Analysis, "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant _Enterococcus faecium_ during growth in human serum" by Xinglin Zhang1,2, Vincent de Maat2, Ana M. Guzmán Prieto2, Tomasz K. Prajsnar3, Jumamurat R. Bayjanov2, Mark de Been2, Malbert R. C. Rogers2, Marc J. M. Bonten2, Stéphane Mesnage3, Rob J. L. Willems2 and Willem van Schaik2,4*
-The goal is to assemble the genome of the bacterium _Enterococcus faecium_ strain, including also steps of quality control, practice trimming, and evaluate which genes might have lead to that strain's adaptation to human blood by comparing RNA sequences and thus gene expression differences.
+The goal of this project is to assemble the provided DNA reads of the bacterium _Enterococcus faecium_ strain to a genome and further steps. The work will include also steps of quality assessment, practicing of trimming, visualization of results and evaluate which genes might have lead to that strain's adaptation to a human blood environment. For the last step, RNA sequences will be compared to evaluate gene expression differences.
 
 
 ## Software and time estimates
