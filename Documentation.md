@@ -1,5 +1,5 @@
 
-##2022-03-29
+## 2022-03-29
 Prepared project plan (aim, software, time plan, data management)
 
 ```
@@ -36,6 +36,7 @@ cd data
 mkdir meta_data
 mkdir raw_data
 mkdir trimmed_data
+```
 
 now finally create the soft link
 example:
