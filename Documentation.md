@@ -55,3 +55,12 @@ cd code
 nano 01_genome_assembly.sh
 ```
 
+now open new terminal, ssh
+then reserve something
+and then check how to specify the nano file
+
+```
+salloc -A uppmax2022-2-5 -M snowy -p core -n 2 -t 02:00:00 --reservation=uppmax2022-2-5_2
+module load bioinfo-tools
+module load canu
+```
