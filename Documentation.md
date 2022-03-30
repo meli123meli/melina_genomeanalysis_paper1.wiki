@@ -46,7 +46,7 @@ ln -s /proj/genomeanalysis2022/Genome_Analysis/Name_of_your_paper/raw_data/file 
 ln -s /proj/genomeanalysis2022/Genome_Analysis/1_Zhang_2017/* ./raw_data/
 ```
 Now create a batch job for running the genome assembly.
-The code will be saved in the code folder under the name 01_assembly.sh and the output file will saved in the analysis folder, subfolder 01_genome_assembly, subfolder 01_canu
+The code will be saved in the code folder under the name 01_genome_assembly.sh and the output file will saved in the analysis folder, subfolder 01_genome_assembly, subfolder 01_canu
 
 
 ```
@@ -62,8 +62,17 @@ and then check how to specify the nano file
 
 ```
 # the new terminal 
-salloc -A uppmax2022-2-5 -M snowy -p core -n 2 -t 02:00:00 --reservation= uppmax2022-2-5_2
+salloc -A uppmax2022-2-5 -M snowy -p core -n 2 -t 01:00:00 --reservation=uppmax2022-2-5_2
 module load bioinfo-tools
 module load canu
 canu -help
+#to find information for the batch script
+```
+
+
+now run the batch script in the code folder
+```
+sbatch 01_genome_assembly.sh
+squeue -M snowy -u melinam
+jobinfo -M snowy -u melinam
 ```
