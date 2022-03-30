@@ -1,0 +1,47 @@
+
+##2022-03-29
+Prepared project plan (aim, software, time plan, data management)
+
+```
+mkdir genome_analysis
+cd genome_anaysis
+clone git https://github.com/meli123meli/melina_genomeanalysis_paper1.git
+```
+
+## 2022-03-30
+understand how github works
+
+set up folders and soft links
+do not upload big data files to github
+start analyses
+Data on uppmax: proj/genomeanalysis2022
+
+```
+ssh username@rackham.uppmax.uu.se
+cd genome_analysis
+```
+never ran these: mkdir raw_data ,but this way you remove a folder: rm -r raw_data
+
+create a soft link from the project folder to my own raw_data folder
+create the same folder structure as in student manual page 7
+you create the entire folders in the github folder I cloned yesterday, BUT: I only push the code folder and maybe some results, never big files
+
+```
+cd melina_genomeanalysis_paper1/
+
+mkdir analyses
+mkdir code
+mkdir data
+cd data
+mkdir meta_data
+mkdir raw_data
+mkdir trimmed_data
+
+now finally create the soft link
+example:
+ln -s /proj/genomeanalysis2022/Genome_Analysis/Name_of_your_paper/raw_data/file ./raw_data/
+
+```
+ln -s /proj/genomeanalysis2022/Genome_Analysis/1_Zhang_2017/* ./raw_data/
+```
+
