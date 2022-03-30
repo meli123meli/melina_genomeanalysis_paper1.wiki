@@ -45,4 +45,13 @@ ln -s /proj/genomeanalysis2022/Genome_Analysis/Name_of_your_paper/raw_data/file 
 ```
 ln -s /proj/genomeanalysis2022/Genome_Analysis/1_Zhang_2017/* ./raw_data/
 ```
+Now create a batch job for running the genome assembly.
+The code will be saved in the code folder under the name 01_assembly.sh and the output file will saved in the analysis folder, subfolder 01_genome_assembly, subfolder 01_canu
+
+
+```
+cd ..
+cd code
+nano 01_genome_assembly.sh
+```
 
