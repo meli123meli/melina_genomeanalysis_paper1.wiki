@@ -76,3 +76,14 @@ sbatch 01_genome_assembly.sh
 squeue -M snowy -u melinam
 jobinfo -M snowy -u melinam
 ```
+
+
+## 2022-03-31
+I want to push my code from yesterday to github
+
+```
+# I am in the code folder
+git add 01_genome_assembly.sh
+git commit -m "first version batch script to run genome assembly"
+git push origin master
+```
