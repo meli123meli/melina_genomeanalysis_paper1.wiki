@@ -87,3 +87,13 @@ git add 01_genome_assembly.sh
 git commit -m "first version batch script to run genome assembly"
 git push origin master
 ```
+This did not work so far
+
+## 2022-04-01
+Try to run assembly again, due to error message
+Created a "new" batch script (copied the old one 01_genome_assembly.sh), removed reservation code and a "-" in a comment
+
+```
+cp 01_genome_assembly.sh 02_genome_assembly.sh
+sbatch 02_genome_assembly.sh
+```
