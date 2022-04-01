@@ -97,3 +97,11 @@ Created a "new" batch script (copied the old one 01_genome_assembly.sh), removed
 cp 01_genome_assembly.sh 02_genome_assembly.sh
 sbatch 02_genome_assembly.sh
 ```
+
+Still problem, I renamed the job inside with a 02 inside
+´´´
+cp 02_genome_assembly.sh 03_genome_assembly.sh
+sbatch -M snowy 03_genome_assembly.sh
+```
+
+
