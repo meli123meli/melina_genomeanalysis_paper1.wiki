@@ -103,5 +103,28 @@ Still problem, I renamed the job inside with a 02 inside
 cp 02_genome_assembly.sh 03_genome_assembly.sh
 sbatch -M snowy 03_genome_assembly.sh
 ```
+Still invalid project
 
+## 2022-04-02
+still trying assembly. This time, add useGrid=false
+```
+cp 03_genome_assembly.sh 04_genome_assembly.sh
+nano 04_genome_assembly.sh
+sbatch 04_genome_assembly.sh
+```
+slurm-6107990.out, error with threads?
+Try different project name instead
+```
+cp 03_genome_assembly.sh 05_genome_assembly.sh
+nano 05_genome_assembly.sh
+sbatch 05_genome_assembly.sh
+```
+Batch job submission failed: Invalid account or account/partition combination specified
+Now try with "old" project code, the grid, and some thread and core option
+```
+cp 03_genome_assembly.sh 06_genome_assembly.sh
+nano 06_genome_assembly.sh
+sbatch 06_genome_assembly.sh
+```
 
+ 
