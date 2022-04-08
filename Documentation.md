@@ -137,12 +137,14 @@ sbatch 06_genome_assembly.sh
 
 ## 2022-04-08
 
-Try enter this instead of just canu in my next assembly
-also create new folder 02canu in case it has problems with duplicate files
+Create new folder 02_canu for next try of assembly in case it has problems with duplicate files.
+
 ```
 cp 06_genome_assembly.sh 07_genome_assembly.sh
 nano 07_genome_assembly.sh
 sbatch 07_genome_assembly.sh
+# try this next setting if file 07 also fails (runs in folder 02_canu)
 module load canu/2.0
 ```
  
+Try to solve github problem now.
