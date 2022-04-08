@@ -168,3 +168,8 @@ In code folder, copy the old script to have a draft to start with.
 cp 07_genome_assembly.sh 08_assembly_evaluation
 nano 08_assembly_evaluation
 ```
+
+Downloaded reference genome for _Enterococcus faecium_
+
+
+
