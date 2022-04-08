@@ -160,3 +160,11 @@ git push origin main
 
 I followed this link
 https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
+
+Preparing the assembly evaluation, once my assembly is done.
+In code folder, copy the old script to have a draft to start with.
+
+```
+cp 07_genome_assembly.sh 08_assembly_evaluation
+nano 08_assembly_evaluation
+```
