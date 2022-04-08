@@ -148,3 +148,15 @@ module load canu/2.0
 ```
  
 Try to solve github problem now.
+
+
+```
+# I am in the folder melina_genomeanalysis_paper1 and want to add the code folder which is one level underneath
+# No let's start with just uploading 07_genome_assembly.sh, I am in folder code
+git add 07_genome_assembly.sh
+git commit -m "latest version batch script to run genome assembly"
+git push origin main
+```
+
+I followed this link
+https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
