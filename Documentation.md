@@ -171,5 +171,15 @@ nano 08_assembly_evaluation
 
 Downloaded reference genome for _Enterococcus faecium_
 
+try to find which module I need to load.
+
+```
+module load bioinfo-tools
+module spider quast
+module load quast
+quast -help
+```
+
+
 
 
