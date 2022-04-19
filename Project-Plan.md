@@ -11,7 +11,7 @@ The following table contains the software I plan to use for different steps and 
 |Step                     |Software           |Input Data      |Output Data      |Time Estimate|
 |:-----------------------:|:-----------------:|:--------------:|:---------------:|:-----------:|
 |Genome Assembly          |Canu               |DNA reads (PacBIO)    |Assembled genome file|4.5 h (1 core)|
-|Assembly Evaluation      |Quast/MUMmerplot   |Assembled Genome	file |Result	         |15 min (1 core)/5 min (1 core)|
+|Assembly Evaluation      |Quast/MUMmerplot   |Assembled Genome	file, reference genome |Result pdf	         |15 min (1 core)/5 min (1 core)|
 |Structural and functional annotation	|Prokka	|Assembled genome       |Annotated genome file	|5 min (1 core)|
 |Synteny Comparison (Homology Search)	  |Blastn (and Act for visualizing result)	       |Assembled annotated genome file, Reference genome from NCBI	|Alignment result | few minutes|	
 |Reads Pre-processing (Quality Check Before)            |FastQC	      |DNA (PacBIO)    |HTML file with quality (download, view locally)           |15min|
