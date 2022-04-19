@@ -189,5 +189,8 @@ evaluate the assembly, choose the .contigs.fasta file
 ```
 # in my canu_02 folder
 cp Efacium_g_assembly_08-04-2022-try01.contigs.fasta /home/melinam/genome_analysis/melina_genomeanalysis_paper1/code/Efacium_g_assembly_08-04-2022-try01.contigs.fasta 
+
+# in code folder
+mv 08_assembly_evaluation 08_assembly_evaluation.sh
 ```
 
