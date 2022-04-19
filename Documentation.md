@@ -192,5 +192,8 @@ cp Efacium_g_assembly_08-04-2022-try01.contigs.fasta /home/melinam/genome_analys
 
 # in code folder
 mv 08_assembly_evaluation 08_assembly_evaluation.sh
+sbatch -M snowy 08_assembly_evaluation.sh
 ```
+Then I downloaded the report.pdf file 
 
+Start to prepare genome annotation
