@@ -184,6 +184,8 @@ quast -help
 
 ## 2022-04-19
 
+evaluate the assembly, choose the .contigs.fasta file
+
 ```
 # in my canu_02 folder
 cp Efacium_g_assembly_08-04-2022-try01.contigs.fasta /home/melinam/genome_analysis/melina_genomeanalysis_paper1/code/Efacium_g_assembly_08-04-2022-try01.contigs.fasta 
