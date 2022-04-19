@@ -197,3 +197,9 @@ sbatch -M snowy 08_assembly_evaluation.sh
 Then I downloaded the report.pdf file 
 
 Start to prepare genome annotation
+
+```
+nano 09_annotation.sh
+```
+
+
