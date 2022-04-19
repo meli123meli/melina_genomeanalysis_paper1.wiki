@@ -199,7 +199,8 @@ Then I downloaded the report.pdf file
 Start to prepare genome annotation
 
 ```
-nano 09_annotation.sh
+cp 08_assembly_evaluation.sh 09_genome_annotation.sh
+nano 09_genome_annotation.sh
 ```
 
 
