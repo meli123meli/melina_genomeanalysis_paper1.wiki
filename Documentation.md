@@ -224,6 +224,10 @@ module load artemis
 art g_annotation_21_04_2022_try01.gff
 ```
 
-
+also check some old files for annotation
+copy the histogram .png file
+```
+less Efacium_g_assembly_08-04-2022-try01.report
+```
 
 
