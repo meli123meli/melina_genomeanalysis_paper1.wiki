@@ -62,7 +62,7 @@ and then check how to specify the nano file
 
 ```
 # the new terminal 
-salloc -A uppmax2022-2-5 -M snowy -p core -n 2 -t 01:00:00 --reservation=uppmax2022-2-5_2
+salloc -A uppmaxxxxx -M snowy -p core -n 2 -t 01:00:00 --reservation=xxxx
 module load bioinfo-tools
 module load canu
 canu -help
@@ -216,6 +216,7 @@ more g_annotation_21_04_2022_try01.ffn
 
 using artemis for visualization
 ```
+salloc -A uppmaxxxx -M snowy -p core -n 2 -t 02:00:00 --reservation=xxxx
 module load bioinfo-tools
 module load artemis
 art g_annotation_21_04_2022_try01.gff
