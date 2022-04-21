@@ -204,3 +204,12 @@ nano 09_genome_annotation.sh
 ```
 
 
+## 2022-04-21
+
+run genome annotation
+```
+sbatch -M snowy 09_genome_annotation.sh
+```
+
+
+
