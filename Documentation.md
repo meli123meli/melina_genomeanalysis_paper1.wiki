@@ -214,5 +214,13 @@ sbatch -M snowy 09_genome_annotation.sh
 more g_annotation_21_04_2022_try01.ffn
 ```
 
+using artemis for visualization
+```
+module load bioinfo-tools
+module load artemis
+art g_annotation_21_04_2022_try01.gff
+```
+
+
 
 
