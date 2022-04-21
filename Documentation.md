@@ -209,6 +209,9 @@ nano 09_genome_annotation.sh
 run genome annotation
 ```
 sbatch -M snowy 09_genome_annotation.sh
+
+#then look at all the output files with "more"
+more g_annotation_21_04_2022_try01.ffn
 ```
 
 
