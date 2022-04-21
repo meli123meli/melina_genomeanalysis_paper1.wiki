@@ -214,9 +214,10 @@ sbatch -M snowy 09_genome_annotation.sh
 more g_annotation_21_04_2022_try01.ffn
 ```
 
-using artemis for visualization
+using artemis for visualization, use interactive session, not salloc!!!
 ```
-salloc -A uppmaxxxx -M snowy -p core -n 2 -t 02:00:00 --reservation=xxxx
+# no! salloc -A uppmaxxxx -M snowy -p core -n 2 -t 02:00:00 --reservation=xxxx
+interactive -A uppmax2022-xxx -t 1:30:00 -c 1 -M snowy 
 module load bioinfo-tools
 module load artemis
 art g_annotation_21_04_2022_try01.gff
