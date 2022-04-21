@@ -215,6 +215,7 @@ more g_annotation_21_04_2022_try01.ffn
 ```
 
 using artemis for visualization, use interactive session, not salloc!!!
+also it has to be in mobaxterm, NOT terminal, for artemis to run
 ```
 # no! salloc -A uppmaxxxx -M snowy -p core -n 2 -t 02:00:00 --reservation=xxxx
 interactive -A uppmax2022-xxx -t 1:30:00 -c 1 -M snowy 
