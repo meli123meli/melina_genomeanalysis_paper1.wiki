@@ -240,8 +240,7 @@ git commit -m "latest version batch script to run genome assembly"
 git push origin main
 
 git add 08_assembly_evaluation.sh
-git commit -m "latest version batch script to run genome assembly"
+git commit -m "latest version batch script to run assembly evaluation"
 git push origin main
-# I should probably have changed the information text
 ```
 
