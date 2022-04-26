@@ -14,9 +14,9 @@ The following table contains the software I plan to use for different steps and 
 |Assembly Evaluation      |Quast/MUMmerplot   |Assembled Genome	file, reference genome |Result pdf	         |15 min (1 core)/5 min (1 core)|
 |Structural and functional annotation	|Prokka	|Assembled genome       |Annotated genome file	|5 min (1 core)|
 |Synteny Comparison (Homology Search)	  |Blastn (and Act for visualizing result)	       |Assembled annotated genome file, Reference genome from NCBI	|Alignment result | few minutes|	
-|Reads Pre-processing (Quality Check Before)            |FastQC	      |DNA (PacBIO)    |HTML file with quality (download, view locally)           |15min|
-|Reads Pre-processing (Trimming)                 |Trimmomatic        |DNA (Illumina)    |trimmed DNA (PacBio) |50 min per file|
-|Reads Pre-processing (Quality Check After)	          |FastQC             |Trimmed DNA (PacBio)|HTML file with quality (download, view locally)       |15min|
+|Reads Pre-processing (Quality Check Before)            |FastQC	      |DNA (Illumina)    |HTML file with quality (download, view locally)           |15min|
+|Reads Pre-processing (Trimming)                 |Trimmomatic        |DNA (Illumina)    |trimmed DNA (Illumina) |50 min per file|
+|Reads Pre-processing (Quality Check After)	          |FastQC             |Trimmed DNA (Illumina)|HTML file with quality (download, view locally)       |15min|
 |RNA Sequence Alignment	  |BWA for mapping	              |Assembled DNA, RNA data |Alignment result	|30 min (paired-end reads, 1 core), 15 min (single reads, 1 core)|
 |Differential Expression Analysis |HtSeq      |Alignment result (with mapped RNA)       |RNA counts    | 2-7h (Paired-end reads)|
 |Differential Expression Analysis |Deseq2 (R) (and HTSeq, not R)	|RNA counts	|R plot, Differential expression          |varies|
