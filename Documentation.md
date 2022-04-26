@@ -231,3 +231,17 @@ less Efacium_g_assembly_08-04-2022-try01.report
 ```
 
 
+## 2022-04-26
+
+```
+# uploading the contents of the folder codeclean, I am in folder codeclean
+git add 07_genome_assembly.sh
+git commit -m "latest version batch script to run genome assembly"
+git push origin main
+
+git add 08_assembly_evaluation.sh
+git commit -m "latest version batch script to run genome assembly"
+git push origin main
+# I should probably have changed the information text
+```
+
