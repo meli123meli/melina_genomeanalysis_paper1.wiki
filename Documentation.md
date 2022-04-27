@@ -258,3 +258,9 @@ gunzip GCF_009734005.1_ASM973400v2_genomic.fna.gz
 sbatch -M snowy 10_synteny_comparison.sh
 ```
 
+Now look at the result in artemis
+```
+module load artemis
+art 10_synteny_blast_27-04-2022.out
+```
+
