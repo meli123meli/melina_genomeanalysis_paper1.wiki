@@ -294,5 +294,5 @@ cp 10_synteny_comparison.sh 11_FastQC_bef-trim.sh
 nano 11_FastQC_bef-trim.sh
 sbatch -M snowy 11_FastQC_bef-trim.sh
 ```
-
+Then download the two html-files.
 
