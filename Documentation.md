@@ -252,7 +252,9 @@ nano 10_synteny_comparison.sh
 interactive -A uppmax2022-xxx -t 1:30:00 -c 1 -M snowy
 module load bioinfo-tools
 module load blast
-# check the blast cookbook and adjust my batch script, then run
+# check the blast cookbook and adjust my batch script
+# unzip the file in the code folder
+gunzip GCF_009734005.1_ASM973400v2_genomic.fna.gz
 sbatch -M snowy 10_synteny_comparison.sh
 ```
 
