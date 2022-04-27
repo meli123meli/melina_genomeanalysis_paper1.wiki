@@ -270,9 +270,13 @@ nano 10_synteny_comparison_02.sh
 sbatch -M snowy 10_synteny_comparison_02.sh
 ```
 Then I try again to run artemis again.
-It is still not working in artemis.
+Use act instead of art
 ```
-cp 10_synteny_comparison.sh 10_synteny_comparison_03.sh
-nano 10_synteny_comparison_03.sh
-sbatch -M snowy 10_synteny_comparison_03.sh
+act
+# then choose
+# 10_synteny_comparison_02.sh for comparison
+# GCF_009734005.1_ASM973400v2_genomic.fna as one sequence
+# Efacium_g_assembly_08-04-2022-try01.contigs.fasta as the other sequence
 ```
+
+Now start Reads-Pre-Processinng on the Illumina data with FastQC and Trimmomatic
