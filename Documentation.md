@@ -290,7 +290,7 @@ FastQC -help
 ```
 Now prepare the script for FastQC
 ```
-cp 10_synteny_comparison.sh 11_FastQC.sh
+cp 10_synteny_comparison.sh 11_FastQC_bef-trim.sh
 nano 11_FastQC_bef-trim.sh
 sbatch -M snowy 11_FastQC_bef-trim.sh
 ```
