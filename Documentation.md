@@ -263,4 +263,16 @@ Now look at the result in artemis
 module load artemis
 art 10_synteny_blast_27-04-2022.out
 ```
-
+It has problems opening the file, so I try -outfmt 6 instead of -outfmt 7 in my batchscript, which I call 10_synteny_comparison_02.sh
+```
+cp 10_synteny_comparison.sh 10_synteny_comparison_02.sh
+nano 10_synteny_comparison_02.sh
+sbatch -M snowy 10_synteny_comparison_02.sh
+```
+Then I try again to run artemis again.
+It is still not working in artemis.
+```
+cp 10_synteny_comparison.sh 10_synteny_comparison_03.sh
+nano 10_synteny_comparison_03.sh
+sbatch -M snowy 10_synteny_comparison_03.sh
+```
