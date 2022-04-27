@@ -249,6 +249,10 @@ Run Blastn between my aligned and annotated genome and the reference genome from
 ```
 cp 09_genome_annotation.sh 10_synteny_comparison.sh
 nano 10_synteny_comparison.sh
-sbatch 10_synteny_comparison.sh
+interactive -A uppmax2022-xxx -t 1:30:00 -c 1 -M snowy
+module load bioinfo-tools
+module load blast
+# check the blast cookbook and adjust my batch script, then run
+sbatch -M snowy 10_synteny_comparison.sh
 ```
 
