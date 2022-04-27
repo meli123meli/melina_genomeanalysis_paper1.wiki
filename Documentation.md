@@ -280,3 +280,13 @@ act
 ```
 
 Now start Reads-Pre-Processinng on the Illumina data with FastQC and Trimmomatic
+```
+module load bioinfo-tools
+module spider fastqc
+module load FastQC
+module spider trimmomatic
+module load trimmomatic
+FastQC -help
+```
+
+
