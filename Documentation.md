@@ -244,3 +244,11 @@ git commit -m "latest version batch script to run assembly evaluation"
 git push origin main
 ```
 
+## 2022-04-27
+Run Blastn between my aligned and annotated genome and the reference genome from NCBI
+```
+cp 09_genome_annotation.sh 10_synteny_comparison.sh
+nano 10_synteny_comparison.sh
+sbatch 10_synteny_comparison.sh
+```
+
