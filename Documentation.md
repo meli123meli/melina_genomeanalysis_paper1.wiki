@@ -296,3 +296,18 @@ sbatch -M snowy 11_FastQC_bef-trim.sh
 ```
 Then download the two html-files.
 
+
+## 2022-04-28
+Trimmomatic
+
+```
+interactive -A uppmax2022-xxx -t 1:30:00 -c 1 -M snowy
+module load bioinfo-tools
+module load trimmomatic
+trimmomatic -help
+cp 11_FastQC_bef-trim.sh 12_Trimmomatic.sh
+nano 12_Trimmomatic.sh
+sbatch -M snowy 12_Trimmomatic.sh
+```
+
+
