@@ -316,3 +316,4 @@ cp 11_FastQC_bef-trim.sh 13_FastQC_after_trim.sh
 nano 13_FastQC_after_trim.sh
 sbatch -M snowy 13_FastQC_after_trim.sh
 ```
+Download the four html-files.
