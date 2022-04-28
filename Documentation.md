@@ -310,4 +310,9 @@ nano 12_Trimmomatic.sh
 sbatch -M snowy 12_Trimmomatic.sh
 ```
 
-
+Then check quality with FastQC again
+```
+cp 11_FastQC_bef-trim.sh 13_FastQC_after_trim.sh
+nano 13_FastQC_after_trim.sh
+sbatch -M snowy 13_FastQC_after_trim.sh
+```
