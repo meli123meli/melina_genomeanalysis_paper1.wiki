@@ -317,3 +317,13 @@ nano 13_FastQC_after_trim.sh
 sbatch -M snowy 13_FastQC_after_trim.sh
 ```
 Download the four html-files.
+
+Time for RNA Sequence Alignment.
+
+```
+cp 13_FastQC_after_trim.sh 14_bwa.sh
+nano 14_bwa.sh
+sbatch -M snowy 12_bwa.sh
+```
+
+
