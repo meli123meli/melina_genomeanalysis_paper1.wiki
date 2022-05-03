@@ -328,7 +328,7 @@ sbatch -M snowy 12_bwa.sh
 
 
 
-## 2022-05-05
+## 2022-05-03
 
 Differential Expression Analysis
 
