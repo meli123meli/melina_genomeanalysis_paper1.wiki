@@ -338,6 +338,7 @@ mkdir slurm_files
 mv slurm-6171387.out slurm_files/
 # etc ...
 cp 14_bwa.sh 15_htseq.sh
-nano 15 htseq.sh
+nano 15_htseq.sh
+sbatch -M snowy 15_htseq.sh
 ```
 
