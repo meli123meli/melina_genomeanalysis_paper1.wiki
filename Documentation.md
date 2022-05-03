@@ -327,3 +327,17 @@ sbatch -M snowy 12_bwa.sh
 ```
 
 
+
+## 2022-05-05
+
+Differential Expression Analysis
+
+```
+# first clean up code folder
+mkdir slurm_files
+mv slurm-6171387.out slurm_files/
+# etc ...
+cp 14_bwa.sh 15_htseq.sh
+nano 15 htseq.sh
+```
+
