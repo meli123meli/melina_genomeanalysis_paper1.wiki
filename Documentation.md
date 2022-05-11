@@ -342,3 +342,6 @@ nano 15_htseq.sh
 sbatch -M snowy 15_htseq.sh
 ```
 
+## 2022-05-11
+
+writing on R script to analyze output data from htseq by usingDESeq2 in R "DESeq2_analysis.R"
