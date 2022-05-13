@@ -352,8 +352,14 @@ writing on R script to analyze output data from htseq by usingDESeq2 in R "DESeq
 update the github, in codeclean:
 
 ```
-git add 09_genome_annotation.sh
-git commit -m "latest version batch script to run genome annotation"
+git pull origin main
+# in text editor, type "i"
+# write comment message
+# ctrl c, ":wq" enter
+# then push
+
+git add * 
+git commit -m "latest version batch scripts"
 git push origin main
 ```
 continue with the other code files
