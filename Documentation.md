@@ -345,3 +345,16 @@ sbatch -M snowy 15_htseq.sh
 ## 2022-05-11
 
 writing on R script to analyze output data from htseq by usingDESeq2 in R "DESeq2_analysis.R"
+
+
+## 2022-05-13
+
+update the github, in codeclean:
+
+```
+git add 09_genome_annotation.sh
+git commit -m "latest version batch script to run genome annotation"
+git push origin main
+```
+continue with the other code files
+continue with R script
