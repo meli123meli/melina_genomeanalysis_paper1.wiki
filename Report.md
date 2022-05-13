@@ -1,3 +1,5 @@
+The work of this repository is based on the paper "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant _Enterococcus faecium_ during growth in human serum".
+
 _The code used to perform the analyses below is found in <a href="https://github.com/meli123meli/melina_genomeanalysis_paper1/tree/main/codeclean"> codeclean </a>._
 _The questions from the manual are answered respectively in flow text or under the "Questions" sub-header._
 
