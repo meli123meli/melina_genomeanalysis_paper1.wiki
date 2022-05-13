@@ -362,5 +362,9 @@ git add *
 git commit -m "latest version batch scripts"
 git push origin main
 ```
-continue with the other code files
+continue with the other code files  
 continue with R script
+search for the function of my top up- and downregulated genes by looking at the annotated genome file
+```
+less g_annotation_21_04_2022_try01.ffn
+```
