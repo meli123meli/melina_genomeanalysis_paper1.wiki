@@ -13,13 +13,23 @@ The mandatory analysis was performed with the software found in the <a href="htt
 The following script was run to obtain the final data:
 `07_genome_assembly.sh`
 
-According to the student manual, the "Canu" software is a _de novo_ whole genome shotgun assembler, which is used primarily for longer reads. Here, PacBio reads were used as raw data input. They originated [?] No trimming was performed prior to the assembly run. The script created several output files, some will be discussed below.
+According to the student manual, the "Canu" software is a _de novo_ whole genome shotgun assembler, which is used primarily for longer reads. Here, PacBio reads were used as raw data input. They originated [?] No trimming was performed prior to the assembly run. The script created several output files, some content will be discussed below. Running this assembly software consists among others of the steps correction and trimming. The program provides an error rate output and information about the final contigs.
 
 ### _Results and interpretation_
 Accessing the report file with `less Efacium_g_assembly_08-04-2022-try01.report` provides insights in the DNA assembly. The figures below show the upper and lower half of the histogram regarding the read size.
+
 ![grafik](https://user-images.githubusercontent.com/98013948/168477175-35a28530-eb5a-4e0f-8f28-defd4079402d.png)
 ![grafik](https://user-images.githubusercontent.com/98013948/168477283-09cddaf7-37c1-4e1f-8b9b-8ebf39edb1d5.png)
-100836 reads were found in total. The histogram shows that many reads had a length in the range of 1000-2000 base pairs, while also showing few longer reads with a maximum read length ranging 22756-23199 base pairs. 
+
+100836 reads were found in total. The histogram shows that many input reads had a length in the range of 1000-2000 base pairs, while also showing few longer reads with a maximum read length ranging 22756-23199 base pairs.  
+Running of the canu software also includes a trimming step as visible in the figures below.
+
+![grafik](https://user-images.githubusercontent.com/98013948/168478406-ebd4e8d3-427b-44fb-921d-6dc7e81264f8.png)
+![grafik](https://user-images.githubusercontent.com/98013948/168478443-8673894e-5230-4967-a663-a0d25ff83fa1.png)
+
+Mainly reads of medium length were trimmed.
+
+
 
 
 ## 2 Assembly Evaluation - 
