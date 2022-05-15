@@ -7,11 +7,16 @@ _The questions from the manual are answered respectively in flow text or under t
 The mandatory analysis was performed with the software found in the <a href="https://github.com/meli123meli/melina_genomeanalysis_paper1/wiki/Project-Plan"> Project Plan </a>.
 
 
-## 1 Genome Assembly - "Canu"
+## 1 Genome Assembly
 
 ### _Method "Canu"_
+The following script was run to obtain the final data:
 `07_genome_assembly.sh`
-### _Results_
+
+According to the student manual, the "Canu" software is a _de novo_ whole genome shotgun assembler, which is used primarily for longer reads. Here, PacBio reads were used as raw data input. They originated [?] No trimming was performed prior to the assembly run. The script created several output files, some will be discussed below.
+
+### _Results and interpretation_
+
 
 
 ## 2 Assembly Evaluation - 
