@@ -1,7 +1,9 @@
 The work of this repository is based on the paper "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant _Enterococcus faecium_ during growth in human serum".
 
 _The code used to perform the analyses below is found in <a href="https://github.com/meli123meli/melina_genomeanalysis_paper1/tree/main/codeclean"> codeclean </a>._
-_The questions from the manual are answered respectively in flow text or under the "Questions" sub-header._
+_The questions from the manual are answered respectively in flow text or under the "Questions" sub-header._  
+
+[Some interesting intro]
 
 # Mandatory Analysis
 The mandatory analysis was performed with the software found in the <a href="https://github.com/meli123meli/melina_genomeanalysis_paper1/wiki/Project-Plan"> Project Plan </a>.
@@ -31,16 +33,20 @@ Mainly reads of medium length were trimmed. In the end, the program had created 
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168478942-5504f715-6690-4d86-a677-ea1119f811d9.png)
 
+The total length is with slightly above 3 mega base pairs similar as the reference genome from the paper. 
+
+
+## 2 Assembly Evaluation
+
+### _Method "QUAST"_ 
+In order to evaluate the genome assembly from the previous step, with the script `08_assembly_evaluation.sh` the program QUAST was run.
 
 
 
-## 2 Assembly Evaluation - 
-### _Method "Quast"_ 
-`08_assembly_evaluation.sh`
-### _Results_
+### _Results and interpretation_
 From the report file
 
-### _Questions_
+
 # Additional Analysis?
 
 
