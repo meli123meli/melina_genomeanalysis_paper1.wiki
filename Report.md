@@ -42,7 +42,16 @@ The total length is with slightly above 3 mega base pairs similar to the referen
 In order to evaluate the genome assembly from the previous step, with the script `08_assembly_evaluation.sh` the program QUAST was run. The software takes the previous genome assembly .contigs.fasta file as an input, as well as a reference genome. The latter had been downloaded from NCBI and derived from the _Enterococcus faecium_ species, however it was not the exact same strain as used in the paper. QUAST produces among others a report.pdf file, which was downloaded and interpreted in the next section.
 
 ### _Results and interpretation_
-From the report file
+According to the report pdf, there were 9 contigs, compared to the genome assembly report, which claimed 8 contigs. 
+The report file compares among others the GC content of the assembled genome and the reference genome. The GC contents could be more alike, however a certain dissimilarity could be due to the fact that the reference genome derived likely from a different _E. faecium_ strain.
+
+![grafik](https://user-images.githubusercontent.com/98013948/168483467-a42127ba-b105-4445-b773-2bf677b582e8.png)
+
+QUAST also found a few misassemblies, where the genome was either relocated, translocated or inverted. Again, this finding could be based on comparing to a different strain's genome. 
+
+![grafik](https://user-images.githubusercontent.com/98013948/168483659-c3a7e71f-7c8e-4061-b4d6-4673d89776ce.png)
+
+
 
 
 # Additional Analysis?
