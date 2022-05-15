@@ -27,7 +27,9 @@ Running of the canu software also includes a trimming step as visible in the fig
 ![grafik](https://user-images.githubusercontent.com/98013948/168478406-ebd4e8d3-427b-44fb-921d-6dc7e81264f8.png)
 ![grafik](https://user-images.githubusercontent.com/98013948/168478443-8673894e-5230-4967-a663-a0d25ff83fa1.png)
 
-Mainly reads of medium length were trimmed.
+Mainly reads of medium length were trimmed. In the end, the program had created 8 contigs, see figure below.
+
+![grafik](https://user-images.githubusercontent.com/98013948/168478942-5504f715-6690-4d86-a677-ea1119f811d9.png)
 
 
 
