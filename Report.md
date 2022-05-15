@@ -33,15 +33,13 @@ Mainly reads of medium length were trimmed. In the end, the program had created 
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168478942-5504f715-6690-4d86-a677-ea1119f811d9.png)
 
-The total length is with slightly above 3 mega base pairs similar as the reference genome from the paper. 
+The total length is with slightly above 3 mega base pairs similar to the reference genome from the paper. 
 
 
 ## 2 Assembly Evaluation
 
 ### _Method "QUAST"_ 
-In order to evaluate the genome assembly from the previous step, with the script `08_assembly_evaluation.sh` the program QUAST was run.
-
-
+In order to evaluate the genome assembly from the previous step, with the script `08_assembly_evaluation.sh` the program QUAST was run. The software takes the previous genome assembly .contigs.fasta file as an input, as well as a reference genome. The latter had been downloaded from NCBI and derived from the _Enterococcus faecium_ species, however it was not the exact same strain as used in the paper. QUAST produces among others a report.pdf file, which was downloaded and interpreted in the next section.
 
 ### _Results and interpretation_
 From the report file
