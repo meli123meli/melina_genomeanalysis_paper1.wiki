@@ -70,9 +70,16 @@ QUAST also found a few misassemblies, where the genome was either relocated, tra
 After the genome assembly had been checked and considered sufficient, in a next step, the genome was annotated by usage of the software "Prokka".
 
 ### _Method "Prokka"_ 
-Prokka is - according to the student manual - a software pipeline specifically suitable for annotatingprokaryotic genomes, in which the software generates an output regarding both structure and function of the input genome. Here, the batch script `09_genome_annotation.sh` was run. The software takes the contigs.fasta file from the assembly as an input. It allows to specify among others genus, species and strain of the organism, and uses its prokka library for the annotation process.
+Prokka is - according to the student manual - a software pipeline specifically suitable for annotatingprokaryotic genomes, in which the software generates an output regarding both structure and function of the input genome. Here, the batch script `09_genome_annotation.sh` was run. The software takes the contigs.fasta file from the assembly as an input. It allows to specify among others genus, species and strain of the organism, and uses its prokka library for the annotation process. The output files I focused on here were the .ffn and .gff files, in connection with the visualization tool "artemis".
 
 ### _Results and interpretation_
+Visualization of the annotation with artemis via `art g_annotation_21_04_2022_try01.gff` allows to sideways scroll along the annotated genome (see below):
+
+![grafik](https://user-images.githubusercontent.com/98013948/168566326-eb5a26f5-a7c0-4ab8-a101-be23d0159f5b.png)
+
+The output shows that prokka was able to find and name genes on both strand directions.
+
+When looking at this file `less g_annotation_21_04_2022_try01.ffn` , [what else can one see here?]
 
 
 
