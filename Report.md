@@ -11,6 +11,8 @@ The mandatory analysis was performed with the software found in the <a href="htt
 
 ## 1 Genome Assembly
 
+As a first step to understand the adaptation mechanism of _E. faecium_ to the human blood stream, it is helpful to assemble the organism's genome. It can later serve as a reference when analyzing RNA samples to learn which genes could have lead to the adaptation to the environment.
+
 ### _Method "Canu"_
 The following script was run to obtain the final data:
 `07_genome_assembly.sh`
@@ -38,8 +40,10 @@ The total length is with slightly above 3 mega base pairs similar to the referen
 
 ## 2 Assembly Evaluation
 
+In order to check whether the assembled genome has sufficient quality for later steps, the quality of the genome assembly output from the previous step needs to be evaluated.
+
 ### _Method "QUAST"_ 
-In order to evaluate the genome assembly from the previous step, with the script `08_assembly_evaluation.sh` the program QUAST was run. The software takes the previous genome assembly .contigs.fasta file as an input, as well as a reference genome. The latter had been downloaded from NCBI and derived from the _Enterococcus faecium_ species, however it was not the exact same strain as used in the paper. QUAST produces among others a report.pdf file, which was downloaded and of which parts are shown and interpreted in the next section.
+With the script `08_assembly_evaluation.sh` the program QUAST was run to perform the named assembly evaluation. The software takes the previous genome assembly .contigs.fasta file as an input, as well as a reference genome. The latter had been downloaded from NCBI and derived from the _Enterococcus faecium_ species, however it was not the exact same strain as used in the paper. QUAST produces among others a report.pdf file, which was downloaded and of which parts are shown and interpreted in the next section.
 
 ### _Results and interpretation_
 
@@ -59,6 +63,14 @@ QUAST also found a few misassemblies, where the genome was either relocated, tra
 ![grafik](https://user-images.githubusercontent.com/98013948/168483659-c3a7e71f-7c8e-4061-b4d6-4673d89776ce.png)
 
 
+
+
+## 3 Assembly Evaluation
+
+After the genome assembly had been checked and considered sufficient, in a next step, the genome was annotated by usage of the software "Prokka".
+
+### _Method "Prokka"_ 
+Prokka is 
 
 
 # Additional Analysis?
