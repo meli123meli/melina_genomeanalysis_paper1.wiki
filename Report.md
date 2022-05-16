@@ -14,12 +14,12 @@ The mandatory analysis was performed with the software found in the <a href="htt
 As a first step to understand the adaptation mechanism of _E. faecium_ to the human blood stream, it is helpful to assemble the organism's genome. It can later serve as a reference when analyzing RNA samples to learn which genes could have lead to the adaptation to the environment.
 
 ### _Method "Canu"_
-The following script was run to obtain the final data:
-`07_genome_assembly.sh`
+The following script was run to obtain the final data: `07_genome_assembly.sh` .
 
 According to the student manual, the "Canu" software is a _de novo_ whole genome shotgun assembler, which is used primarily for longer reads. Here, PacBio reads were used as raw data input. They originated [?] No trimming was performed prior to the assembly run. The script created several output files, some content will be discussed below. Running this assembly software consists among others of the steps correction and trimming. The program provides an error rate output and information about the final contigs.
 
 ### _Results and interpretation_
+
 Accessing the report file with `less Efacium_g_assembly_08-04-2022-try01.report` provides insights in the DNA assembly. The figures below show the upper and lower half of the histogram regarding the read size.
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168477175-35a28530-eb5a-4e0f-8f28-defd4079402d.png)
@@ -53,7 +53,6 @@ According to the extrated table from report pdf (displayed below), there were 9 
 ![grafik](https://user-images.githubusercontent.com/98013948/168484055-6d976da3-11de-4488-b30d-9753a9190197.png)
 
 
-
 The report file compares among others the GC content of the assembled genome and the reference genome. From the table it looks like the GC content of assembled genome and reference genome are very similar (37.79 % vs 37.88 %). The GC contents could be more alike when looking at the figure below, though a certain dissimilarity could be due to the fact that the reference genome derived likely from a different _E. faecium_ strain.
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168483467-a42127ba-b105-4445-b773-2bf677b582e8.png)
@@ -70,7 +69,8 @@ QUAST also found a few misassemblies, where the genome was either relocated, tra
 After the genome assembly had been checked and considered sufficient, in a next step, the genome was annotated by usage of the software "Prokka".
 
 ### _Method "Prokka"_ 
-Prokka is - according to the student manual - a software pipeline specifically suitable for annotatingprokaryotic genomes, in which the software generates an output regarding both structure and function of the input genome. Here, the batch script `09_genome_annotation.sh` was run. The software takes the contigs.fasta file from the assembly as an input. It allows to specify among others genus, species and strain of the organism, and uses its prokka library for the annotation process. The output files I focused on here were the .ffn and .gff files, in connection with the visualization tool "artemis".
+Prokka is - according to the student manual - a software pipeline specifically suitable for annotating prokaryotic genomes, in which the software generates an output regarding both structure and function of the input genome. Here, the batch script `09_genome_annotation.sh` was run. The software takes the contigs.fasta file from the assembly as an input. It allows to specify among others genus, species and strain of the organism, and uses its prokka library for the annotation process. The output files I focused on here were the .ffn and .gff files, in connection with the visualization tool "artemis".
+
 
 ### _Results and interpretation_
 Visualization of the annotation with artemis via `art g_annotation_21_04_2022_try01.gff` allows to sideways scroll along the annotated genome (see below):
