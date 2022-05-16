@@ -368,3 +368,15 @@ search for the function of my top up- and downregulated genes by looking at the 
 ```
 less g_annotation_21_04_2022_try01.ffn
 ```
+
+
+## 2022-05-16
+
+tnseq
+
+```
+cp 15_htseq.sh 17_htseq_tn.sh
+nano 17_htseq_tn.sh
+sbatch 17_htseq_tn.sh
+```
+
