@@ -39,16 +39,18 @@ The total length is with slightly above 3 mega base pairs similar to the referen
 ## 2 Assembly Evaluation
 
 ### _Method "QUAST"_ 
-In order to evaluate the genome assembly from the previous step, with the script `08_assembly_evaluation.sh` the program QUAST was run. The software takes the previous genome assembly .contigs.fasta file as an input, as well as a reference genome. The latter had been downloaded from NCBI and derived from the _Enterococcus faecium_ species, however it was not the exact same strain as used in the paper. QUAST produces among others a report.pdf file, which was downloaded and interpreted in the next section.
+In order to evaluate the genome assembly from the previous step, with the script `08_assembly_evaluation.sh` the program QUAST was run. The software takes the previous genome assembly .contigs.fasta file as an input, as well as a reference genome. The latter had been downloaded from NCBI and derived from the _Enterococcus faecium_ species, however it was not the exact same strain as used in the paper. QUAST produces among others a report.pdf file, which was downloaded and of which parts are shown and interpreted in the next section.
 
 ### _Results and interpretation_
+
+According to the extrated table from report pdf (displayed below), there were 9 contigs in the assembly, compared to the genome assembly report, which claimed 8 contigs. The longest contig is with an approximate length of 2.7 mb not much shorter than the total genome length of ca. 3.1 mb length or the reference genome length of 2.9 mb. 
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168484034-cdf19de4-930b-4dc8-8b04-640b83815988.png)
 ![grafik](https://user-images.githubusercontent.com/98013948/168484055-6d976da3-11de-4488-b30d-9753a9190197.png)
 
 
-According to the report pdf, there were 9 contigs, compared to the genome assembly report, which claimed 8 contigs. 
-The report file compares among others the GC content of the assembled genome and the reference genome. The GC contents could be more alike, however a certain dissimilarity could be due to the fact that the reference genome derived likely from a different _E. faecium_ strain.
+
+The report file compares among others the GC content of the assembled genome and the reference genome. From the table it looks like the GC content of assembled genome and reference genome are very similar (37.79 % vs 37.88 %). The GC contents could be more alike when looking at the figure below, though a certain dissimilarity could be due to the fact that the reference genome derived likely from a different _E. faecium_ strain.
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168483467-a42127ba-b105-4445-b773-2bf677b582e8.png)
 
