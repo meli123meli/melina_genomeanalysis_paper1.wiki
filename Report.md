@@ -70,7 +70,11 @@ QUAST also found a few misassemblies, where the genome was either relocated, tra
 After the genome assembly had been checked and considered sufficient, in a next step, the genome was annotated by usage of the software "Prokka".
 
 ### _Method "Prokka"_ 
-Prokka is 
+Prokka is - according to the student manual - a software pipeline specifically suitable for annotatingprokaryotic genomes, in which the software generates an output regarding both structure and function of the input genome. Here, the batch script `09_genome_annotation.sh` was run. The software takes the contigs.fasta file from the assembly as an input. It allows to specify among others genus, species and strain of the organism, and uses its prokka library for the annotation process.
+
+### _Results and interpretation_
+
+
 
 
 # Additional Analysis?
