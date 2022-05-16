@@ -375,8 +375,12 @@ less g_annotation_21_04_2022_try01.ffn
 tnseq
 
 ```
-cp 15_htseq.sh 17_htseq_tn.sh
-nano 17_htseq_tn.sh
-sbatch 17_htseq_tn.sh
+cp 14_bwa.sh 17_bwa_tn.sh
+nano 17_bwa_tn.sh
+sbatch 17_bwa_tn.sh
+
+cp 15_htseq.sh 18_htseq_tn.sh
+nano 18_htseq_tn.sh
+sbatch 18_htseq_tn.sh
 ```
 
