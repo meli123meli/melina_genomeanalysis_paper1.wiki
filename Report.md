@@ -43,7 +43,7 @@ In order to evaluate the genome assembly from the previous step, with the script
 
 ### _Results and interpretation_
 
-According to the extrated table from report pdf (displayed below), there were 9 contigs in the assembly, compared to the genome assembly report, which claimed 8 contigs. The longest contig is with an approximate length of 2.7 mb not much shorter than the total genome length of ca. 3.1 mb length or the reference genome length of 2.9 mb. 
+According to the extrated table from report pdf (displayed below), there were 9 contigs in the assembly, compared to the genome assembly report, which claimed 8 contigs. The longest contig is with an approximate length of 2.7 mb not much shorter than the total genome length of ca. 3.1 mb length or the reference genome length of 2.9 mb. The N50 is the same value as the longest contig.
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168484034-cdf19de4-930b-4dc8-8b04-640b83815988.png)
 ![grafik](https://user-images.githubusercontent.com/98013948/168484055-6d976da3-11de-4488-b30d-9753a9190197.png)
