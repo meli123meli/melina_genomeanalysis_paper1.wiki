@@ -383,4 +383,4 @@ cp 15_htseq.sh 18_htseq_tn.sh
 nano 18_htseq_tn.sh
 sbatch 18_htseq_tn.sh
 ```
-
+plus writing the R script for this analysis as well: 19_DESeq2_Tn.R
