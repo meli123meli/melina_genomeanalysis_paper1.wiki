@@ -92,8 +92,28 @@ Generally, the anntotation process seems reasonable enough to continue the next 
 
 ### _Method "Blastn"_ 
 
+THe method allows to compare the aligned genome with a reference genome from NCBI. As a query, the .contig.fasta file from the assembled genome is used, the reference genome is used to create a database. Different output formats can be chosen.
+For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to the student manual, it is used to graphically compare two or more DNA sequences (from BLAST) pairwise with each other.
 
 
+### _Results and interpretation_
+
+`less 10_synteny_blast_27-04-2022.out` gives the following output (output format 7):  
+
+![grafik](https://user-images.githubusercontent.com/98013948/168775259-45d06142-8504-4845-a549-33979c9e7d37.png)
+
+
+`less 10_synteny_blast_27-04-2022_02.out` reveals the following (output format :  
+![grafik](https://user-images.githubusercontent.com/98013948/168775068-3d9c78f8-741e-46eb-8cb4-32b83b4dcab0.png)
+
+
+```
+act
+# then choose
+# 10_synteny_comparison_02.sh for comparison
+# GCF_009734005.1_ASM973400v2_genomic.fna as one sequence
+# Efacium_g_assembly_08-04-2022-try01.contigs.fasta as the other sequence
+```
 
 # Additional Analysis?
 
