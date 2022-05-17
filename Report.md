@@ -107,7 +107,7 @@ For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to
 ![grafik](https://user-images.githubusercontent.com/98013948/168777307-f7779d08-f5ed-4685-9185-c9f9ed507023.png)
 
 The two outputs show the same results, just with different amount of information provided in the header. In total 5564 hits were found.
-The headlines used are the following: "Fields: query acc.ver, subject acc.ver, % identity, alignment length, mismatches, gap opens, q. start, q. end, s. start, s. end, evalue, bit score". From this, a high identity  and low e-value are of particular interest. The most upper match in the first output  has 99.984 % identity, an alignment length of 137662 basepairs, and only 5 mismatches.
+The headlines used are the following: "Fields: query acc.ver, subject acc.ver, % identity, alignment length, mismatches, gap opens, q. start, q. end, s. start, s. end, evalue, bit score". From this, a high identity  and low e-value are of particular interest. The most upper match in the first output  has 99.984 % identity, an alignment length of 137662 basepairs, and only 5 mismatches. The e-value is with "0" really low, even though I assume the real e-value is slightly above 0 and such a small number just can't be displayed by the software.
 
 In a second step of synteny comparison, the self-assembled genome and the reference genome were graphically compared in act. 
 
