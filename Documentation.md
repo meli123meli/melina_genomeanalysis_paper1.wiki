@@ -384,3 +384,8 @@ nano 18_htseq_tn.sh
 sbatch 18_htseq_tn.sh
 ```
 plus writing the R script for this analysis as well: 19_DESeq2_Tn.R
+
+
+## 2022-05-17
+keep working on wiki  
+continue data interpretation
