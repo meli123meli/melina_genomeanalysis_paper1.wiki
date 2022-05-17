@@ -157,11 +157,17 @@ The methods used are similar to what was described in section 6 and 7. ´The bat
 
 ### _Results and interpretation_
 
-![grafik](https://user-images.githubusercontent.com/98013948/168804200-713d5639-96b3-4099-a970-17fe1aa67772.png)
+![grafik](https://user-images.githubusercontent.com/98013948/168805577-bdd1e452-87dc-4f46-b41e-edae96dd922e.png)
+![grafik](https://user-images.githubusercontent.com/98013948/168805767-a64db01d-7dbe-47c5-8965-6cb158f570e2.png)
+
+![grafik](https://user-images.githubusercontent.com/98013948/168804200-713d5639-96b3-4099-a970-17fe1aa67772.png)  
 Serum BHI
 
+![grafik](https://user-images.githubusercontent.com/98013948/168805407-56148e02-4632-4761-8b2f-5b34c71672b8.png)
+![grafik](https://user-images.githubusercontent.com/98013948/168805073-ac061ef1-6a30-4c00-9d61-3dc3dc530aed.png)
+![grafik](https://user-images.githubusercontent.com/98013948/168805151-81b0eab5-b1b6-4507-a02d-60ee99990618.png)
 
-![grafik](https://user-images.githubusercontent.com/98013948/168804444-8c1fc282-3261-43c7-b465-eac591f723d7.png)
+![grafik](https://user-images.githubusercontent.com/98013948/168804444-8c1fc282-3261-43c7-b465-eac591f723d7.png)  
 Serum Hserum
 
 
