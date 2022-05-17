@@ -114,6 +114,11 @@ The headlines used are the following: "Fields: query acc.ver, subject acc.ver, %
 In a second step of synteny comparison, the self-assembled genome and the reference genome were graphically compared with `act`. 
 
 
+## Reads Pre-processing
+
+When using other software than prokka, where a certain processing of the raw data input is part of the pipeline, DNA sequence read quality need to be assessed, and sequence parts of bad quality are trimmed away, followed by another step of quality assessment. As the software prokka had been used and long PacBio reads were used for that software, trimming was not needed. However, to practice this essential step of input data preparation, the steps of quality assessment, trimming and another quality assessment were practiced with Illumina reads of the same bacteria organism.
+
+
 # Additional Analysis?
 
 
