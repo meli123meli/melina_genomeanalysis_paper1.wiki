@@ -135,6 +135,14 @@ When using other software than prokka, where a certain processing of the raw dat
 
 
 
+### _Results and interpretation_
+
+![grafik](https://user-images.githubusercontent.com/98013948/168802770-db48647b-68b8-48d3-99a5-f55c7b95a2a9.png)
+
+![grafik](https://user-images.githubusercontent.com/98013948/168802942-4f5fc479-db75-418b-a5ac-1b2c469e9fa2.png)
+
+![grafik](https://user-images.githubusercontent.com/98013948/168803463-930fdd7b-4f7d-4d59-b5f3-f9ff36549e41.png)
+
 
 # Additional Analysis
 
@@ -144,6 +152,17 @@ As the paper had analyzed the gene expression of _E. faecium_ both by looking at
 
 ### _Method "BWA" and "Htseq" and "DESeq2"_
 The methods used are similar to what was described in section 6 and 7. ´The batch scripts [] were run.
+
+
+
+### _Results and interpretation_
+
+![grafik](https://user-images.githubusercontent.com/98013948/168804200-713d5639-96b3-4099-a970-17fe1aa67772.png)
+Serum BHI
+
+
+![grafik](https://user-images.githubusercontent.com/98013948/168804444-8c1fc282-3261-43c7-b465-eac591f723d7.png)
+Serum Hserum
 
 
 
