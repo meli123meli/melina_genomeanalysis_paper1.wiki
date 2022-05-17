@@ -389,3 +389,7 @@ plus writing the R script for this analysis as well: 19_DESeq2_Tn.R
 ## 2022-05-17
 keep working on wiki  
 continue data interpretation
+```
+interactive -A uppmax2022-xxx -t 2:30:00 -c 1 -M snowy 
+```
+
