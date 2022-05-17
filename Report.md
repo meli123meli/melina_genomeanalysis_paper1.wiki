@@ -92,8 +92,8 @@ Generally, the anntotation process seems reasonable enough to continue the next 
 
 ### _Method "Blastn"_ 
 
-THe method allows to compare the aligned genome with a reference genome from NCBI. As a query, the .contig.fasta file from the assembled genome is used, the reference genome is used to create a database. Different output formats can be chosen.
-For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to the student manual, it is used to graphically compare two or more DNA sequences (from BLAST) pairwise with each other.
+THe method allows to compare the aligned genome with a reference genome from NCBI. As a query, the .contig.fasta file from the assembled genome is used, the reference genome is used to create a database. Different output formats can be chosen.  
+For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to the student manual, it is used to graphically compare two or more DNA sequences (from BLAST) pairwise with each other. Three files had to be chosen after the program had been started via module loading and `act`, `Efacium_g_assembly_08-04-2022-try01.contigs.fasta` and `GCF_009734005.1_ASM973400v2_genomic.fna` as the sequence files, `10_synteny_comparison_02.sh` for the comparison. 
 
 
 ### _Results and interpretation_
@@ -102,20 +102,15 @@ For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168778593-0c4e7c2a-7799-49dc-a7e1-34e698d38900.png)
 
-
 `less 10_synteny_blast_27-04-2022_02.out` reveals the following (output format 6):  
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168777307-f7779d08-f5ed-4685-9185-c9f9ed507023.png)
 
+The two outputs show the same results, just with different amount of information provided in the header. In total 5564 hits were found.
+The headlines used are the following: "Fields: query acc.ver, subject acc.ver, % identity, alignment length, mismatches, gap opens, q. start, q. end, s. start, s. end, evalue, bit score". 
 
+In a second step of synteny comparison, the self-assembled genome and the reference genome were graphically compared in act. 
 
-```
-act
-# then choose
-# 10_synteny_comparison_02.sh for comparison
-# GCF_009734005.1_ASM973400v2_genomic.fna as one sequence
-# Efacium_g_assembly_08-04-2022-try01.contigs.fasta as the other sequence
-```
 
 # Additional Analysis?
 
