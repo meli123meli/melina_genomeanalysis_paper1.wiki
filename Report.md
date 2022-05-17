@@ -113,6 +113,7 @@ The headlines used are the following: "Fields: query acc.ver, subject acc.ver, %
 
 In a second step of synteny comparison, the self-assembled genome and the reference genome were graphically compared with `act`. 
 
+![grafik](https://user-images.githubusercontent.com/98013948/168815321-0c1f9845-5361-4d15-8bd6-3349d6006dfb.png)
 
 ## 5 Reads Pre-processing
 
