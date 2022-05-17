@@ -94,7 +94,7 @@ To evaluate whether the assembled genome had a similar synteny as the reference 
 
 ### _Method "Blastn" and "act"_ 
 
-THe method allows to compare the aligned genome with a reference genome from NCBI. As a query, the .contig.fasta file from the assembled genome is used, the reference genome is used to create a database. Different output formats can be chosen.  
+THe method allows to compare the aligned genome with a reference genome from NCBI. The batch script `10_synteny_comparison.sh` and `10_synteny_comparison_02.sh` was run: As a query, the .contig.fasta file from the assembled genome is used, the reference genome is used to create a database. Different output formats can be chosen.  
 For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to the student manual, it is used to graphically compare two or more DNA sequences (from BLAST) pairwise with each other. Three files had to be chosen after the program had been started via module loading and `act`, `Efacium_g_assembly_08-04-2022-try01.contigs.fasta` and `GCF_009734005.1_ASM973400v2_genomic.fna` as the sequence files, `10_synteny_comparison_02.sh` for the comparison. 
 
 
@@ -116,10 +116,20 @@ In a second step of synteny comparison, the self-assembled genome and the refere
 
 ## Reads Pre-processing
 
-When using other software than prokka, where a certain processing of the raw data input is part of the pipeline, DNA sequence read quality need to be assessed, and sequence parts of bad quality are trimmed away, followed by another step of quality assessment. As the software prokka had been used and long PacBio reads were used for that software, trimming was not needed. However, to practice this essential step of input data preparation, the steps of quality assessment, trimming and another quality assessment were practiced with Illumina reads of the same bacteria organism.
+When using other software than prokka, where a certain processing of the raw data input is part of the pipeline, DNA sequence read quality needs to be assessed. Subsequently, sequence parts of bad quality are trimmed away, followed by another step of quality assessment. As the software prokka had been used, with long PacBio reads as input data, trimming was not needed. However, to practice this essential step of input data preparation, the steps of quality assessment, trimming and another quality assessment were practiced with Illumina reads of the same bacteria organism.
+
+### _Method "FastQC" and "Trimmomatic"_
 
 
-# Additional Analysis?
+### _Results and interpretation_
+
+
+# Additional Analysis
+
+As the paper had anaylzed the gene expression of _E. faecium_ both by looking at RNA and transposons, I thought it would be interesting to learn more about this "Tn-seq", both to get to know to the idea, and to compare the results of both methods to each other.
+
+## 
+
 
 
 
