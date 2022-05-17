@@ -85,12 +85,12 @@ When looking at this file `less g_annotation_21_04_2022_try01.ffn`, the genes fo
 ![grafik](https://user-images.githubusercontent.com/98013948/168771202-91da72e9-525c-4c7c-bccf-26a9de9a172c.png)
 
 Once more there are the 9 found contigs listed, as well as for example the number of 3118 coding sequences.
-Generally, the anntotation process seems reasonable enough to continue the next steps and check the file for a synteny comparison
+Generally, the anntotation process seems reasonable enough to continue the next steps and check the assembled file for a synteny comparison as well.
 
 
 ## 4 Synteny comparison
 
-### _Method "Blastn"_ 
+### _Method "Blastn" and "act"_ 
 
 THe method allows to compare the aligned genome with a reference genome from NCBI. As a query, the .contig.fasta file from the assembled genome is used, the reference genome is used to create a database. Different output formats can be chosen.  
 For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to the student manual, it is used to graphically compare two or more DNA sequences (from BLAST) pairwise with each other. Three files had to be chosen after the program had been started via module loading and `act`, `Efacium_g_assembly_08-04-2022-try01.contigs.fasta` and `GCF_009734005.1_ASM973400v2_genomic.fna` as the sequence files, `10_synteny_comparison_02.sh` for the comparison. 
@@ -107,7 +107,7 @@ For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to
 ![grafik](https://user-images.githubusercontent.com/98013948/168777307-f7779d08-f5ed-4685-9185-c9f9ed507023.png)
 
 The two outputs show the same results, just with different amount of information provided in the header. In total 5564 hits were found.
-The headlines used are the following: "Fields: query acc.ver, subject acc.ver, % identity, alignment length, mismatches, gap opens, q. start, q. end, s. start, s. end, evalue, bit score". 
+The headlines used are the following: "Fields: query acc.ver, subject acc.ver, % identity, alignment length, mismatches, gap opens, q. start, q. end, s. start, s. end, evalue, bit score". From this, a high identity  and low e-value are of particular interest. The most upper match in the first output  has 99.984 % identity, an alignment length of 137662 basepairs, and only 5 mismatches.
 
 In a second step of synteny comparison, the self-assembled genome and the reference genome were graphically compared in act. 
 
