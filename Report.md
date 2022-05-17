@@ -100,11 +100,13 @@ For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to
 
 `less 10_synteny_blast_27-04-2022.out` gives the following output (output format 7):  
 
-![grafik](https://user-images.githubusercontent.com/98013948/168775259-45d06142-8504-4845-a549-33979c9e7d37.png)
+![grafik](https://user-images.githubusercontent.com/98013948/168778593-0c4e7c2a-7799-49dc-a7e1-34e698d38900.png)
 
 
-`less 10_synteny_blast_27-04-2022_02.out` reveals the following (output format :  
-![grafik](https://user-images.githubusercontent.com/98013948/168775068-3d9c78f8-741e-46eb-8cb4-32b83b4dcab0.png)
+`less 10_synteny_blast_27-04-2022_02.out` reveals the following (output format 6):  
+
+![grafik](https://user-images.githubusercontent.com/98013948/168777307-f7779d08-f5ed-4685-9185-c9f9ed507023.png)
+
 
 
 ```
