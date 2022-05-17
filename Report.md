@@ -90,6 +90,8 @@ Generally, the anntotation process seems reasonable enough to continue the next 
 
 ## 4 Synteny comparison
 
+To evaluate whether the assembled genome had a similar synteny as the reference genome, meaning for example whether longer sequence parts were inverted or not, a blast search and graphic comparison can be performed.
+
 ### _Method "Blastn" and "act"_ 
 
 THe method allows to compare the aligned genome with a reference genome from NCBI. As a query, the .contig.fasta file from the assembled genome is used, the reference genome is used to create a database. Different output formats can be chosen.  
@@ -109,7 +111,7 @@ For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to
 The two outputs show the same results, just with different amount of information provided in the header. In total 5564 hits were found.
 The headlines used are the following: "Fields: query acc.ver, subject acc.ver, % identity, alignment length, mismatches, gap opens, q. start, q. end, s. start, s. end, evalue, bit score". From this, a high identity  and low e-value are of particular interest. The most upper match in the first output  has 99.984 % identity, an alignment length of 137662 basepairs, and only 5 mismatches. The e-value is with "0" really low, even though I assume the real e-value is slightly above 0 and such a small number just can't be displayed by the software.
 
-In a second step of synteny comparison, the self-assembled genome and the reference genome were graphically compared in act. 
+In a second step of synteny comparison, the self-assembled genome and the reference genome were graphically compared with `act`. 
 
 
 # Additional Analysis?
