@@ -133,7 +133,7 @@ When using other software than prokka, where a certain processing of the raw dat
 
 ### _Method "Htseq" and "DESeq2"_
 
-
+Two conditions were compared - growth in 
 
 ### _Results and interpretation_
 
@@ -148,7 +148,7 @@ When using other software than prokka, where a certain processing of the raw dat
 
 As the paper had analyzed the gene expression of _E. faecium_ both by looking at RNA and transposons, I thought it would be interesting to learn more about this "Tn-seq", both to get to know to the idea, and to compare the results of both methods to each other.
 
-## 9 Transposon analysis
+## 8 Transposon analysis
 
 ### _Method "BWA" and "Htseq" and "DESeq2"_
 The methods used are similar to what was described in section 6 and 7. ´The batch scripts [] were run.
