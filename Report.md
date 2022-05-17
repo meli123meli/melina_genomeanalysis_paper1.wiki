@@ -123,7 +123,11 @@ When using other software than prokka, where a certain processing of the raw dat
 
 ### _Results and interpretation_
 
+
+
 ## 6 RNA sequence alignment
+
+### _Method "bwa"_
 
 ## 7 Differential expression analysis - RNA
 
@@ -136,10 +140,10 @@ When using other software than prokka, where a certain processing of the raw dat
 
 As the paper had analyzed the gene expression of _E. faecium_ both by looking at RNA and transposons, I thought it would be interesting to learn more about this "Tn-seq", both to get to know to the idea, and to compare the results of both methods to each other.
 
-## Differential expression analysis - Transposons
+## 9 Transposon analysis
 
-### _Method "Htseq" and "DESeq2"_
-
+### _Method "BWA" and "Htseq" and "DESeq2"_
+The methods used are similar to what was described in section 6 and 7. ´The batch scripts [] were run.
 
 
 
