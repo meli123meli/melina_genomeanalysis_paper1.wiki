@@ -77,7 +77,7 @@ Visualization of the annotation with artemis via `art g_annotation_21_04_2022_tr
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168566326-eb5a26f5-a7c0-4ab8-a101-be23d0159f5b.png)
 
-The output shows that prokka was able to find and name genes on both strand directions.
+The output shows that prokka was able to find and name genes on both strand directions. There is three lines for the forward strand, for each coding frame, and three for the reverse strand.
 
 When looking at this file `less g_annotation_21_04_2022_try01.ffn`, the genes found and annotated in the bacteria are displayed. In total, the software found 3207 genes, including genes encoding for "hypothetical proteins".
 `less g_annotation_21_04_2022_try01.txt` provides the following output:  
