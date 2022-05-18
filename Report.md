@@ -122,14 +122,15 @@ When filtering out smaller regions, the overall picture looks a bit more matchin
 
 ## 5 Reads Pre-processing
 
-When using other software than prokka, where a certain processing of the raw data input is part of the pipeline, DNA sequence read quality needs to be assessed. Subsequently, sequence parts of bad quality are trimmed away, followed by another step of quality assessment. As the software prokka had been used, with long PacBio reads as input data, trimming was not needed. However, to practice this essential step of input data preparation, the steps of quality assessment, trimming and another quality assessment were practiced with Illumina reads of the same bacteria organism.
+When using other software than prokka, where a certain processing of the raw data input is part of the pipeline, DNA sequence read quality needs to be assessed. Subsequently, sequence parts of bad quality are trimmed away, followed by another step of quality assessment. This is important, as bad sequences from the start will be a problem even in later analysis.  
+As the software prokka had been used - with long PacBio reads as input data - trimming was not needed. However, to practice this essential step of input data preparation, the steps of quality assessment, trimming and another quality assessment were practiced with Illumina reads of the same bacteria organism.
 
 ### _Method "FastQC" and "Trimmomatic"_
-
+The student manual describes the software FastQC as a software one can use to investigate the quality of short reads which originate from high throughput sequencing, with an output report file for visualization of different quality aspects. Here, different components of the output report are displayed in a table and discussed. 
 
 ### _Results and interpretation_
 
-In the following table, "F" stands for "forward", "R" for "reverse".  
+In the following table, "F" stands for "forward", "R" for "reverse". 
 
 
 |   **Step**                       | **Before Trimming** | **After Trimming Paired** | **After Trimming Unpaired** |
