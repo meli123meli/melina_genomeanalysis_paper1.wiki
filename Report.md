@@ -129,12 +129,10 @@ When using other software than prokka, where a certain processing of the raw dat
 
 ### _Results and interpretation_
 add graphics here
-|Step                     |Before           |After      |Output Data      |Time Estimate|
-|:-----------------------:|:-----------------:|:--------------:|:---------------:|:-----------:|
-|Genome Assembly          |      |   
-|Assembled genome file|4.5 h (1 core)|
-|Assembly Evaluation      |Quast/MUMmerplot   |Assembled Genome	file, reference genome |Result pdf	         |15 min (1 core)/5 min (1 core)|
-|Structural and functional annotation	|Prokka	|Assembled genome       |Annotated genome file	|5 min (1 core)|
+|Step                     |Before Trimming    |After Trimming Paired |After Trimming Unpaired  |
+|:-----------------------:|:-----------------:|:--------------------:|:-----------------------:|
+|Forward Sequence length  |                   |                      |                         |                   
+
 
 ## 6 RNA sequence alignment
 
