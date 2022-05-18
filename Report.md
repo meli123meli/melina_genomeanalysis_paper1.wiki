@@ -136,6 +136,8 @@ In the following table, "F" stands for "forward", "R" for "reverse".
 |:--------------------------------:|:-------------------:|:-------------------------:|:---------------------------:|
 | **Sequence length F**            |   90                |         36-90             |        36-90                |  
 | **Sequence length R**            |   90                |         36-90             |        36-90                |
+| **GC % F**                       |   37                |         37                |        37                   |  
+| **GC % R**                       |   37                |         37                |        **35**               |
 | **Per base sequence quality F**  |![grafik](https://user-images.githubusercontent.com/98013948/169040759-29e8df52-2c6d-43ba-a195-4c026dee9c7d.png)  |  ![grafik](https://user-images.githubusercontent.com/98013948/169043000-0d962c10-9217-4d5a-bfe4-d2568fabd512.png)  | ![grafik](https://user-images.githubusercontent.com/98013948/169043590-c8443c32-824d-471e-8820-a4c60c2de398.png) |  
 | **Per base sequence quality R**  | ![grafik](https://user-images.githubusercontent.com/98013948/169045784-c7977d3c-4e2e-4571-a80f-864f9a2a84c8.png) | ![grafik](https://user-images.githubusercontent.com/98013948/169046028-89f5c3fa-d59f-46ca-a09f-1888c6d41938.png) | ![grafik](https://user-images.githubusercontent.com/98013948/169046312-696b326c-c012-4070-8801-f2452cf03f9c.png)|
  
