@@ -128,11 +128,18 @@ When using other software than prokka, where a certain processing of the raw dat
 
 
 ### _Results and interpretation_
-add graphics here
-|   **Step**                   | **Before Trimming** | **After Trimming Paired** | **After Trimming Unpaired** |
-|:----------------------------:|:-------------------:|:-------------------------:|:---------------------------:|
-| **Forward Sequence length**  |   90                |         36-90             |        36-90                |  
-| **Forward Sequence length**  |   90                |         36-90             |        36-90                | 
+
+In the following table, "F" stands for "forward", "R" for "reverse".  
+
+
+|   **Step**                       | **Before Trimming** | **After Trimming Paired** | **After Trimming Unpaired** |
+|:--------------------------------:|:-------------------:|:-------------------------:|:---------------------------:|
+| **Sequence length F**            |   90                |         36-90             |        36-90                |  
+| **Sequence length R**            |   90                |         36-90             |        36-90                |
+| **Per base sequence quality F**  |![grafik](https://user-images.githubusercontent.com/98013948/169040759-29e8df52-2c6d-43ba-a195-4c026dee9c7d.png)                |         36-90             |        36-90                |  
+| **Per base sequence quality R**  |   90                |         36-90             |        36-90                |
+ 
+
 
                  
 
