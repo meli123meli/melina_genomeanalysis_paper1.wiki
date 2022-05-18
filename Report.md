@@ -129,9 +129,12 @@ When using other software than prokka, where a certain processing of the raw dat
 
 ### _Results and interpretation_
 add graphics here
-|Step                     |Before Trimming    |After Trimming Paired |After Trimming Unpaired  |
-|:-----------------------:|:-----------------:|:--------------------:|:-----------------------:|
-|Forward Sequence length  |                   |                      |                         |                   
+|   **Step**                   | **Before Trimming** | **After Trimming Paired** | **After Trimming Unpaired** |
+|:----------------------------:|:-------------------:|:-------------------------:|:---------------------------:|
+| **Forward Sequence length**  |   90                |         36-90             |        36-90                |  
+| **Forward Sequence length**  |   90                |         36-90             |        36-90                | 
+
+                 
 
 
 ## 6 RNA sequence alignment
