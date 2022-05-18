@@ -131,13 +131,7 @@ When using other software than prokka, where a certain processing of the raw dat
 add graphics here
 |Step                     |Before           |After      |Output Data      |Time Estimate|
 |:-----------------------:|:-----------------:|:--------------:|:---------------:|:-----------:|
-|Genome Assembly          |
-![grafik](https://user-images.githubusercontent.com/98013948/169009566-33d9311d-96b2-46da-bc81-8399128b80f0.png)
-![grafik](https://user-images.githubusercontent.com/98013948/169009578-02fb1e84-d932-4d33-b9b3-2d35801c9804.png)
-               |![grafik](https://user-images.githubusercontent.com/98013948/169009745-418f3e1c-cafc-4b12-9d83-1789d57cabcc.png)    
-![grafik](https://user-images.githubusercontent.com/98013948/169009803-bee6aeca-f90c-4a9a-aea6-36cb80375407.png)
-![grafik](https://user-images.githubusercontent.com/98013948/169009814-55bdd9bc-4400-4cca-88b5-91dbd25a6b96.png)
-![grafik](https://user-images.githubusercontent.com/98013948/169009819-0d9fb3fb-80f1-4cc0-b257-a83c15945240.png)
+|Genome Assembly          |      |   
 |Assembled genome file|4.5 h (1 core)|
 |Assembly Evaluation      |Quast/MUMmerplot   |Assembled Genome	file, reference genome |Result pdf	         |15 min (1 core)/5 min (1 core)|
 |Structural and functional annotation	|Prokka	|Assembled genome       |Annotated genome file	|5 min (1 core)|
