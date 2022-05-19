@@ -94,7 +94,7 @@ Generally, the anntotation process seems reasonable enough to continue the next 
 To evaluate whether the assembled genome had a similar synteny as the reference genome, meaning for example whether longer sequence parts were inverted or not, a blast search and graphic comparison can be performed.
 
 ### _Method "Blastn" and "act"_ 
-THe method allows to compare the aligned genome with a reference genome from NCBI. The batch script `10_synteny_comparison.sh` and `10_synteny_comparison_02.sh` (different output formats respectively) were run: As a query, the .contig.fasta file from the assembled genome is used, the reference genome is used to create a database. Different output formats can be chosen. Blastn is part of BLAST, a "local alignment algorithm" (student manual), with which here a nucleotide query, the assembled genome, is compared to a database, here the reference genome.
+The method allows to compare the aligned genome with a reference genome from NCBI. The batch script `10_synteny_comparison.sh` and `10_synteny_comparison_02.sh` (different output formats respectively) were run: As a query, the .contig.fasta file from the assembled genome is used, the reference genome is used to create a database. Different output formats can be chosen. Blastn is part of BLAST, a "local alignment algorithm" (student manual), with which here a nucleotide query, the assembled genome, is compared to a database, here the reference genome.
 For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to the student manual, it is used to graphically compare two or more DNA sequences (from BLAST) pairwise with each other. Three files had to be chosen after the program had been started via module loading and `act`:
 * `Efacium_g_assembly_08-04-2022-try01.contigs.fasta` and `GCF_009734005.1_ASM973400v2_genomic.fna` as the sequence files,   
 * `10_synteny_blast_27-04-2022_02.out` for the comparison. 
@@ -173,14 +173,14 @@ As a final output, 6 bam files were generated, from 3 biological replicates per 
 
 ## 7 Differential expression analysis - RNA
 
-With BWA, the RNA reads have been mapped to the reference genome - the assembled genome from the first step. 
+After the RNA reads have been mapped to the reference genome - the assembled genome from the first step, htseq can be used.
 
 ### _Method "Htseq" and "DESeq2"_
 To investigate the differential gene expression, the software htseq counts the previously mapped RNA reads. The script `15_htseq.sh` was run: One of the inputs, the gff file, the annotated genome, needed to be adjusted, meaning the nucleotide sequence had to be removed. Indices for the previously created bam files were made and several parameters had to be set for the counting step. Among others, file specific features of the annotation file, such as forward and reverse strand, the bam format, and the fact that the bam files had been sorted by positions, had to be added to the script.  
-The created output files were downloaded. DESeq2 and dependent R-packages were installed, loaded, and the code found in `16_DESeq2_analysis.R` was used to investigate the log2fold change. Additionally, the five most upregulated and downregulated genes were noted.
+The created output files were downloaded. DESeq2 and dependent R-packages were installed, loaded, and the code found in `16_DESeq2_analysis.R` was used (ran in R-Studio) to investigate the log2fold change. Additionally, the five most upregulated and downregulated genes were noted.
 
 ### _Results and interpretation_
-Two conditions were compared - growth in human blood serum or broth.
+Two conditions were compared - growth in human blood serum or BH. 
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168802770-db48647b-68b8-48d3-99a5-f55c7b95a2a9.png)
 ![grafik](https://user-images.githubusercontent.com/98013948/168802942-4f5fc479-db75-418b-a5ac-1b2c469e9fa2.png)
@@ -200,7 +200,7 @@ The most up- and downregulated genes noted were searched for in the gff file and
 | EFEADKAH_00194    | PTS system fructose-specific EIIABC component            |        -5.50                   |
 | EFEADKAH_00837    | 3-oxoacyl-[acyl-carrier-protein] reductase FabG          |        -5.49                   |
 
-All the gene up- or downregulations shown in the table (and red dots in figure below) are significant. It appears that - similar to the findings in the paper - most of the shown upregulated genes are involved in purine biosynthesis (search the named upper gene names in UniProt https://www.uniprot.org/ ), apparently PurS, PurL and PurQ are interacting with each other. The downregulated gene Tagatose-6-phosphate kinase is involved in carbohydrate metabolism, the Acyl carrier protein is involved for example in fatty acid synthesis.  
+All the gene up- or downregulations shown in the table above (and red dots in figure below) are significant. It appears that - similar to the findings in the paper - most of the shown upregulated genes are involved in purine biosynthesis (search the named upper gene names in UniProt https://www.uniprot.org/ ), apparently PurS, PurL and PurQ are interacting with each other. The downregulated gene Tagatose-6-phosphate kinase is involved in carbohydrate metabolism, the Acyl carrier protein is involved for example in fatty acid synthesis.  
 The graphic below emphasizes that there is a large amount of genes whose expression patterns change depending on the growing condition of the bacteria. For future studies, it would be interesting to filter more than just the top five and lowest five genes, and additionally see which families they belong to and if there are any further trends. 
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168803463-930fdd7b-4f7d-4d59-b5f3-f9ff36549e41.png)
@@ -210,12 +210,12 @@ The graph above  shows that many genes are expressed differently between when th
 
 # Additional Analysis
 
-As the paper had analyzed the gene expression of _E. faecium_ both by looking at RNA sequences and by checking the location of transposons in the genes, I thought it would be interesting to learn more about this "Tn-seq" method, to learn more about this concept, and to compare the results of both methods to each other.
+As the paper had analyzed the gene expression of _E. faecium_ both by looking at RNA sequences and by checking the location of transposons in the genes, I thought it would be interesting to learn more about this "Tn-seq" method, the concept, and to compare the results of both methods to each other.
 
 ## 8 Transposon analysis
 
 ### _Method "BWA" and "samtools" and "Htseq" and "DESeq2"_
-The methods used are similar to what was described in section 6 and 7. ´The batch scripts `17_bwa_tn.sh` and `18_htseq_tn.sh` were run, the code in R studio is saved in the file `19_DESeq2_Tn.R`. Instead of using the RNA sequences as in step 6 and 7, the RNA sequences [processed as the following see paper]
+The methods used are similar to what was described in section 6 and 7. ´The batch scripts `17_bwa_tn.sh` and `18_htseq_tn.sh` were run, the code in R studio is saved in the file `19_DESeq2_Tn.R`. Instead of using the RNA sequences as in step 6 and 7, the RNA sequences had been pre-processed according to were transposons had been located (for more information see the paper).
 
 ### _Results and interpretation_
 In the table below, the results created in R studio with `19_DESeq2_Tn.R` are summarized. None of the differences in gene expression were significant, as only black dots are shown in the graphs and the log2FoldChange row reveals that p-values were either NA or too high. 
@@ -226,9 +226,9 @@ In the table below, the results created in R studio with `19_DESeq2_Tn.R` are su
 | **log2FoldChange** |![grafik](https://user-images.githubusercontent.com/98013948/169364917-607e252e-e6d4-4370-862b-95cd6638ba3b.png) ![grafik](https://user-images.githubusercontent.com/98013948/169365449-5e277917-d3ed-4151-80a6-271909abca9d.png) |  ![grafik](https://user-images.githubusercontent.com/98013948/168805073-ac061ef1-6a30-4c00-9d61-3dc3dc530aed.png) ![grafik](https://user-images.githubusercontent.com/98013948/168805151-81b0eab5-b1b6-4507-a02d-60ee99990618.png)  | 
 | **Graph** | ![grafik](https://user-images.githubusercontent.com/98013948/168804200-713d5639-96b3-4099-a970-17fe1aa67772.png) |![grafik](https://user-images.githubusercontent.com/98013948/168804444-8c1fc282-3261-43c7-b465-eac591f723d7.png)  |
 
-An explanation for this could be maybe a lower amount of reads, thus higher p-values. The authors also used other methods.  
+An explanation for this could be maybe a lower amount of reads, thus higher p-values. The authors also partly used other methods/software.  
 
-Most of the (unsignificant) top up- and downregulated genes from the table above are listed as hypothetical proteins. One could search the sequences in a database to figure out if their function has been noted somewhere, however for now I focus on the few genes which were annotated in the results, (1) is condition BHI Serum, (2) is condition Serum Hserum:  
+Most of the (unsignificant) top up- and downregulated genes from the table above are listed as hypothetical proteins. One could search the sequences in a database to figure out if their function has been noted somewhere, however for now I focus on the few genes which were annotated in the results, (1) is condition BHI Serum, (2) is condition Serum Hserum. Hserum is heat-inactivated serum.
 
 | **Name in htseq**   | **Name from gff**                                 | **approximate log2FoldChange** | 
 |:-------------------:|:-------------------------------------------------:|:------------------------------:|
@@ -238,7 +238,7 @@ Most of the (unsignificant) top up- and downregulated genes from the table above
 | EFEADKAH_02513 (2)  | putative succinyl-diaminopimelate desuccinylase   |    21.94                       |
 | EFEADKAH_00235 (2)  | Protein YhgF                                      |    -8.84                       |
 
-Searching in UniProt (https://www.uniprot.org/) leads to the conclusion that the function of Ribosomal large subunit pseudouridine synthase B is to synthesize pseudouridine from uracile in ribosomal RNA. IS1595 family transposase ISCco3 might have some methyltransferase activity, putative succinyl-diaminopimelate desuccinylase in _Mycobacterium tuberculosis_ is involved in lysine synthesis and the Protein encoded by _YhgF_ likely in nucleic acid binding. It appears that there is no trend in these (unsignificant) findings.
+Searching in UniProt (https://www.uniprot.org/) leads to the conclusion that the function of Ribosomal large subunit pseudouridine synthase B is to synthesize pseudouridine from uracile in ribosomal RNA. IS1595 family transposase ISCco3 might have some methyltransferase activity, putative succinyl-diaminopimelate desuccinylase in _Mycobacterium tuberculosis_ is involved in lysine synthesis and the Protein encoded by _YhgF_ likely in nucleic acid binding. It appears that there is no trend in these (unsignificant) findings. One could consider a different method for data analysis.
 
 
 # Final Remarks and Conclusion
