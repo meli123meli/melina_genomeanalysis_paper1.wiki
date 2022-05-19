@@ -126,12 +126,12 @@ When using other software than prokka, where a certain processing of the raw dat
 As the software prokka had been used - with long PacBio reads as input data - trimming was not needed. However, to practice this essential step of input data preparation, the steps of quality assessment, trimming and another quality assessment were practiced with Illumina reads of the same bacteria organism.
 
 ### _Method "FastQC" and "Trimmomatic"_
-The student manual describes the software FastQC as a software one can use to investigate the quality of short reads which originate from high throughput sequencing, with an output report file for visualization of different quality aspects. Here, different components of the output report are displayed in a table and discussed. 
+The student manual describes the software FastQC as a software one can use to investigate the quality of short reads which originate from high throughput sequencing, with an output report file for visualization of different quality aspects. Here, different components of the output report are displayed in a table and discussed.  
+Trimmomatic is described by the student manual to be used to trim and crop data from Illumina and to remove adapters, and it is considered to be fast. One needs to keep in mind that the order of filter step settings put in the script matters.
 
 ### _Results and interpretation_
 
-In the following table, "F" stands for "forward", "R" for "reverse". 
-
+In the following table, "F" stands for "forward", "R" for "reverse". The table only contains parts of the result files.  
 
 |   **Step**                        | **Before Trimming** | **After Trimming Paired** | **After Trimming Unpaired** |
 |:---------------------------------:|:-------------------:|:-------------------------:|:---------------------------:|
@@ -147,7 +147,7 @@ In the following table, "F" stands for "forward", "R" for "reverse".
 | **Per base sequence quality R**   | ![grafik](https://user-images.githubusercontent.com/98013948/169045784-c7977d3c-4e2e-4571-a80f-864f9a2a84c8.png) | ![grafik](https://user-images.githubusercontent.com/98013948/169046028-89f5c3fa-d59f-46ca-a09f-1888c6d41938.png) | ![grafik](https://user-images.githubusercontent.com/98013948/169046312-696b326c-c012-4070-8801-f2452cf03f9c.png)|
  
 As visible in the table above, the sequence length is reduced in all trimming conditions. The sequence length distribution changed. Before the trimming, sequences had a length of 90, after trimming some previously longer sequences were shortened.  
-The GC content remained unchanged, as expected, with the exception of the trimmed unpaired result (R), were the GC content was reduced by 2 %. The per sequence GC content curve also looks less smooth in that case. 
+The GC content remained unchanged, as expected, with the exception of the trimmed unpaired result (R), were the GC content was reduced by 2 %. The per sequence GC content curve also looks less smooth in that case.  
 When comparing the per base sequence quality, the forward sequence already had a good quality before trimming in contrast to the reverse sequence, where the quality was lower in the later reads. Trimming with paired reads reduced the variance in both strands, and increased the quality for the reverse strand reads. However, the unpaired reads trimming reduced quality of the already good forward reads, whereas it improved the later reads quality of the reverse strand.  
 Overall, trimming seemed more successful when using the paired reads, and lead to a more consistent result especially for the reverse strand, where the unpaired read process lead to lot of variation in the plots compared to the rest.
 
