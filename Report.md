@@ -282,10 +282,13 @@ In the table below, the results created in R studio with `19_DESeq2_Tn.R` are su
 An explanation for this could be maybe a lower amount of reads, thus higher p-values. The authors also used other methods.  
 
 Most of the (unsignificant) top up- and downregulated genes from the table above are listed as hypothetical proteins. One could search the sequences in a database to figure out if their function has been noted somewhere, however for now I focus on the few genes which were annotated in the results, (1) is condition BHI Serum, (2) is condition Serum Hserum:  
-| **Name in htseq** | **Name from gff**                                        | **approximate log2FoldChange** | 
-|:-----------------:|:--------------------------------------------------------:|:------------------------------:|
-| EFEADKAH_01144    | Ribosomal large subunit pseudouridine synthase B         |    3.61 |
-| 
+| **Name in htseq**   | **Name from gff**                                 | **approximate log2FoldChange** | 
+|:-------------------:|:-------------------------------------------------:|:------------------------------:|
+| EFEADKAH_01144 (1)  | Ribosomal large subunit pseudouridine synthase B  |    23.04                       |
+| EFEADKAH_02705 (1)  | IS1595 family transposase ISCco3                  |   -22.21                       |
+| EFEADKAH_01144 (2)  | Ribosomal large subunit pseudouridine synthase B  |    23.46                       |
+| EFEADKAH_02513 (2)  | putative succinyl-diaminopimelate desuccinylase   |    21.94                       |
+| EFEADKAH_00235 (2)  | Protein YhgF                                      |    -8.84                       |
 
 
 
