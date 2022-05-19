@@ -94,8 +94,10 @@ Generally, the anntotation process seems reasonable enough to continue the next 
 To evaluate whether the assembled genome had a similar synteny as the reference genome, meaning for example whether longer sequence parts were inverted or not, a blast search and graphic comparison can be performed.
 
 ### _Method "Blastn" and "act"_ 
-THe method allows to compare the aligned genome with a reference genome from NCBI. The batch script `10_synteny_comparison.sh` and `10_synteny_comparison_02.sh` (different output formats respectively) were run: As a query, the .contig.fasta file from the assembled genome is used, the reference genome is used to create a database. Different output formats can be chosen. Blastn is part of BLAST, a "local alignment algorithm", with which here a nucleotide query, the assembled genome, is compared to a database, here the reference genome.
-For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to the student manual, it is used to graphically compare two or more DNA sequences (from BLAST) pairwise with each other. Three files had to be chosen after the program had been started via module loading and `act`, `Efacium_g_assembly_08-04-2022-try01.contigs.fasta` and `GCF_009734005.1_ASM973400v2_genomic.fna` as the sequence files, `10_synteny_blast_27-04-2022_02.out` for the comparison. 
+THe method allows to compare the aligned genome with a reference genome from NCBI. The batch script `10_synteny_comparison.sh` and `10_synteny_comparison_02.sh` (different output formats respectively) were run: As a query, the .contig.fasta file from the assembled genome is used, the reference genome is used to create a database. Different output formats can be chosen. Blastn is part of BLAST, a "local alignment algorithm" (student manual), with which here a nucleotide query, the assembled genome, is compared to a database, here the reference genome.
+For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to the student manual, it is used to graphically compare two or more DNA sequences (from BLAST) pairwise with each other. Three files had to be chosen after the program had been started via module loading and `act`:
+* `Efacium_g_assembly_08-04-2022-try01.contigs.fasta` and `GCF_009734005.1_ASM973400v2_genomic.fna` as the sequence files,   
+* `10_synteny_blast_27-04-2022_02.out` for the comparison. 
 
 
 ### _Results and interpretation_
@@ -110,7 +112,7 @@ For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to
 The two outputs show the same results, just with different amount of information provided in the header. In total 5564 hits were found.
 The headlines used are the following: "Fields: query acc.ver, subject acc.ver, % identity, alignment length, mismatches, gap opens, q. start, q. end, s. start, s. end, evalue, bit score". From this, a high identity  and low e-value are of particular interest. The most upper match in the first output  has 99.984 % identity, an alignment length of 137662 basepairs, and only 5 mismatches. The e-value is with "0" really low, even though I assume the real e-value is slightly above 0 and such a small number just can't be displayed by the software.
 
-In a second step of synteny comparison, the self-assembled genome and the reference genome were graphically compared with `act`. The reference genome is on top, the .contig.fasta file on the bottom. Certain regions of shorter length are overlapping. Red areas mean the matching regions are in the same order, blue means the order is reversed.
+In a second step of synteny comparison, the self-assembled genome and the reference genome were graphically compared with `act`. With ine sequence on top, the the other file on the bottom. Certain regions of shorter length are overlapping. Red areas mean the matching regions are in the same order, blue means the order is reversed.
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168815321-0c1f9845-5361-4d15-8bd6-3349d6006dfb.png)
 
@@ -118,7 +120,8 @@ When filtering out smaller regions, the overall picture looks a bit more matchin
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168818115-2a890412-77bd-413b-ab99-912b4eac4738.png)
 
-Even though the genomes are ordered quite different in many parts, overall the sequences seems to be present in the reference genome. The change of order can be explained by the fact that the reference genome is likely from a different strain.
+Even though the genomes are ordered quite differently in many parts, overall the sequences seems to be present in the reference genome. The change of order can be explained by the fact that the reference genome is likely from a different strain. Maybe some misassembly also occured.
+
 
 ## 5 Reads Pre-processing
 
