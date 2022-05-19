@@ -146,7 +146,10 @@ In the following table, "F" stands for "forward", "R" for "reverse".
 | **Per base sequence quality F**   |![grafik](https://user-images.githubusercontent.com/98013948/169040759-29e8df52-2c6d-43ba-a195-4c026dee9c7d.png)  |  ![grafik](https://user-images.githubusercontent.com/98013948/169043000-0d962c10-9217-4d5a-bfe4-d2568fabd512.png)  | ![grafik](https://user-images.githubusercontent.com/98013948/169043590-c8443c32-824d-471e-8820-a4c60c2de398.png) |  
 | **Per base sequence quality R**   | ![grafik](https://user-images.githubusercontent.com/98013948/169045784-c7977d3c-4e2e-4571-a80f-864f9a2a84c8.png) | ![grafik](https://user-images.githubusercontent.com/98013948/169046028-89f5c3fa-d59f-46ca-a09f-1888c6d41938.png) | ![grafik](https://user-images.githubusercontent.com/98013948/169046312-696b326c-c012-4070-8801-f2452cf03f9c.png)|
  
-As visible in the table above, the sequence length is reduced in all trimming conditions. The sequence length distribution changed. Before the trimming, sequences had a length of 90, after trimming some previously longer sequences were shortened. 
+As visible in the table above, the sequence length is reduced in all trimming conditions. The sequence length distribution changed. Before the trimming, sequences had a length of 90, after trimming some previously longer sequences were shortened.  
+The GC content remained unchanged, as expected, with the exception of the trimmed unpaired result (R), were the GC content was reduced by 2 %. The per sequence GC content curve also looks less smooth in that case. 
+When comparing the per base sequence quality, the forward sequence already had a good quality before trimming in contrast to the reverse sequence, where the quality was lower in the later reads. Trimming with paired reads reduced the variance in both strands, and increased the quality for the reverse strand reads. However, the unpaired reads trimming reduced quality of the already good forward reads, whereas it improved the later reads quality of the reverse strand.  
+Overall, trimming seemed more successful when using the paired reads, and lead to a more consistent result especially for the reverse strand, where the unpaired read process lead to lot of variation in the plots compared to the rest.
 
 
 
