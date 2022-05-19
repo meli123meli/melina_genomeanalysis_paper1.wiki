@@ -230,10 +230,6 @@ The most up- and downregulated genes noted were searched for in the gff file and
 | EFEADKAH_00837    | 3-oxoacyl-[acyl-carrier-protein] reductase FabG          |        -5.49                   |
 
 
-
-
-
-
 ![grafik](https://user-images.githubusercontent.com/98013948/168803463-930fdd7b-4f7d-4d59-b5f3-f9ff36549e41.png)
 
 
