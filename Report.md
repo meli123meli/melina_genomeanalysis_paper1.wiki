@@ -1,9 +1,12 @@
-The work of this repository is based on the paper "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant _Enterococcus faecium_ during growth in human serum".  
+The work of this repository is based on the paper "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant _Enterococcus faecium_ during growth in human serum" (by Xinglin Zhang1,2, Vincent de Maat2, Ana M. Guzmán Prieto2, Tomasz K. Prajsnar3, Jumamurat R. Bayjanov2,
+Mark de Been2, Malbert R. C. Rogers2, Marc J. M. Bonten2, Stéphane Mesnage3, Rob J. L. Willems2
+and Willem van Schaik2,4*).
+
+The above paper is discussing how the gut commensal _Enterociccus faecium_ can not only infect immunsuppressant humans, but also enters their blood stream, and is resistant to several antibiotics. The authors used several bioinformatic methods to assemble the genome of strain E745, and subsequently analyzed RNA and transposons to evaluate which genes enable this bacteria's survival in the human blood stream. This is important for get a better understanding of the organism and subsequently for helping patients in the future. 
 
 _The code used to perform the analyses below is found in <a href="https://github.com/meli123meli/melina_genomeanalysis_paper1/tree/main/codeclean"> codeclean </a>._ The batch scripts are numbered from 07 to 19.
 _The questions from the manual are answered respectively in flow text or under the "Questions" sub-header._  
 
-[Some interesting intro]
 
 # Mandatory Analysis
 The mandatory analysis was performed with the software found in the <a href="https://github.com/meli123meli/melina_genomeanalysis_paper1/wiki/Project-Plan"> Project Plan </a>.
