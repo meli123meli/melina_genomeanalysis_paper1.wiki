@@ -122,7 +122,7 @@ When filtering out smaller regions, the overall picture looks a bit more matchin
 
 Even though the genomes are ordered quite different in many parts, overall the sequences seems to be present in the reference genome. The change of order can be explained by the fact that the reference genome is likely from a different strain.
 
-### _Reaminaing Questions_
+### _Remaining Questions_
 
 * How relevant is the output format that you choose?
 * How do the resulting hits vary when you change the minimum e-value?
@@ -165,12 +165,18 @@ The number of sequences is reduced from ca. 1.67 million in both strands to 1.59
 Overall, trimming seemed more successful when using the paired reads, and lead to a more consistent result especially for the reverse strand. However the unpaired read process lead to lot of variation in the plots compared to the rest and should not be used in later analysis. Generally, I would have continued with the results of the paired reads trimming, but maybe would have dived deeper into further settings possible in the trimming to customize it better. 
 
 ### _Remaining questions_
-What do the LEADING, TRAILING and SLIDINGWINDOW options do?
+* What do the LEADING, TRAILING and SLIDINGWINDOW options do?
 
 
 ## 6 RNA sequence alignment
 
+For answering the question of this work, which genes might have contributed to adapation of the bacteria to survival in human serum, one needs to align reads against a reference. Subsequently, this can be used for investigating differential expression of genes at a later step. 
+
 ### _Method "bwa"_
+With BWA, sequences can be mapped against a reference (assembled) genome, assuming no introns are in the sequences (student manual). Thus it is suitable for the bacteria sequences of this project. The script `14_bwa.sh` was run. RNA sequences from two different conditions, "BH" and "Serum"
+
+### _Results and interpretation_
+
 
 ## 7 Differential expression analysis - RNA
 
