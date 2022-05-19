@@ -216,13 +216,18 @@ Two conditions were compared - growth in human blood serum or broth.
 
 The most up- and downregulated genes noted were searched for in the gff file and monitored in the table below:  
 
-| **Name in htseq** | **Name from gff**                                          | **approximate log2FoldChange** | 
-|:-----------------:|:----------------------------------------------------------:|:----------------------------:|
-| EFEADKAH_00588    | Phosphoribosylformylglycinamidine synthase subunit PurS    |         9.34         | 
-| EFEADKAH_00587    | Phosphoribosylformylglycinamidine synthase subunit PurQ  |         9.17             | 
-| EFEADKAH_00589    | Phosphoribosylaminoimidazole-succinocarboxamide synthase | 9.00  |
-| EFEADKAH_00586    | Phosphoribosylformylglycinamidine synthase subunit PurL  |  8.92 |
-| EFEADKAH_00585    | Amidophosphoribosyltransferase | 8.79 |
+| **Name in htseq** | **Name from gff**                                        | **approximate log2FoldChange** | 
+|:-----------------:|:--------------------------------------------------------:|:------------------------------:|
+| EFEADKAH_00588    | Phosphoribosylformylglycinamidine synthase subunit PurS  |         9.34                   | 
+| EFEADKAH_00587    | Phosphoribosylformylglycinamidine synthase subunit PurQ  |         9.17                   | 
+| EFEADKAH_00589    | Phosphoribosylaminoimidazole-succinocarboxamide synthase |         9.00                   |
+| EFEADKAH_00586    | Phosphoribosylformylglycinamidine synthase subunit PurL  |         8.92                   |
+| EFEADKAH_00585    | Amidophosphoribosyltransferase                           |         8.79                   |
+| EFEADKAH_00193    | Tagatose-6-phosphate kinase                              |        -6.02                   |
+| EFEADKAH_00839    | Acyl carrier protein                                     |        -5.70                   |
+| EFEADKAH_00838    | Malonyl CoA-acyl carrier protein transacylase            |        -5.64                   |
+| EFEADKAH_00194    | PTS system fructose-specific EIIABC component            |        -5.50                   |
+| EFEADKAH_00837    | 3-oxoacyl-[acyl-carrier-protein] reductase FabG          |        -5.49                   |
 
 
 
