@@ -173,9 +173,29 @@ Overall, trimming seemed more successful when using the paired reads, and lead t
 For answering the question of this work, which genes might have contributed to adapation of the bacteria to survival in human serum, one needs to align reads against a reference. Subsequently, this can be used for investigating differential expression of genes at a later step. 
 
 ### _Method "bwa"_
-With BWA, sequences can be mapped against a reference (assembled) genome, assuming no introns are in the sequences (student manual). Thus it is suitable for the bacteria sequences of this project. The script `14_bwa.sh` was run. RNA sequences from two different conditions, "BH" and "Serum"
+With BWA, sequences can be mapped against a reference (assembled) genome, assuming no introns are in the sequences (student manual). Thus it is suitable for the bacteria sequences of this project. The script `14_bwa.sh` was run:  
+In a first step, an index file for the assembled genome was created. RNA sequences from two different conditions, "BH" and "Serum" (trim-paired), were used, with three biological replicates, and a forward and reverse file per each replicate, thus it was 12 files as input.  
+After running BWA on the input, subsequently, each sam file was sorted via samtools, as sam files are very large, and bam files were created
 
 ### _Results and interpretation_
+As a final output, 6 bam files were generated, from 3 biological replicates per condition. 
+
+
+### _Remaining questions_
+
+* What percentage of your reads map back to your contigs? Why do you think that is?
+* What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
+* What percentage of reads map to genes?
+* How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
+* What do you interpret from your read coverage differences across the genome?
+* Do you see big differences between replicates?
+
+- What is the structure of a SAM file, and how does it relate to a BAM file?
+- What is the structure of vcf and bcf files?
+- How many SNPs and INDELs do you get?
+- How is the quality of those variants?
+- What is the difference between the variant quality, the mapping quality and the fastq quality?
+- How are these variants distributed along the genome?
 
 
 ## 7 Differential expression analysis - RNA
