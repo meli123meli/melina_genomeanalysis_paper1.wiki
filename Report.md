@@ -2,10 +2,10 @@ The work of this repository is based on the paper **"RNA-seq and Tn-seq reveal f
 Mark de Been2, Malbert R. C. Rogers2, Marc J. M. Bonten2, Stéphane Mesnage3, Rob J. L. Willems2
 and Willem van Schaik2,4*).
 
-The above paper is discussing how the gut commensal _Enterociccus faecium_ can not only infect immunsuppressant humans, but also enters their blood stream, and is resistant to several antibiotics. The authors used several bioinformatic methods to assemble the genome of strain E745, and subsequently analyzed RNA and transposons to evaluate which genes enable this bacteria's survival in the human blood stream. This is important for getting a better understanding of the organism and subsequently for helping patients in the future.  
+The above paper is discussing how the gut commensal _Enterociccus faecium_ can not only infect immunsuppressant humans, but also enters their blood stream, and is resistant to several antibiotics. The authors used several bioinformatic methods to assemble the genome of strain E745, and subsequently investigate RNA and transposons to evaluate which genes enable this bacteria's survival in the human blood stream. This is important for getting a better understanding of the organism and subsequently for helping patients in the future.  
 In the following, part of the paper's provided raw data were used in order to perform similar analysis and compare some of the results, aiming to answer the question of which genes help this bacteria to survive in the human blood stream. 
 
-_The code used to perform the analyses below is found in <a href="https://github.com/meli123meli/melina_genomeanalysis_paper1/tree/main/codeclean"> codeclean </a>._ The batch scripts are numbered from 07 to 19.
+_The code used to perform the analyses below is found in <a href="https://github.com/meli123meli/melina_genomeanalysis_paper1/tree/main/codeclean"> codeclean </a>._ _The batch scripts are numbered from 07 to 19._
 _The questions from the manual are answered partly in the flow text._  
 
 
