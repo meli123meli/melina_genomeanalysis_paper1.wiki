@@ -6,10 +6,11 @@ The above paper is discussing how the gut commensal _Enterociccus faecium_ can n
 In the following, part of the paper's provided raw data were used in order to perform similar analysis and compare some of the results, aiming to answer the question of which genes help this bacteria to survive in the human blood stream. 
 
 _The code used to perform the analyses below is found in <a href="https://github.com/meli123meli/melina_genomeanalysis_paper1/tree/main/codeclean"> codeclean </a>._ The batch scripts are numbered from 07 to 19.
-_The questions from the manual are answered respectively in flow text or under the "Questions" sub-header._  
+_The questions from the manual are answered partly in the flow text._  
 
 
 # Mandatory Analysis
+
 The mandatory analysis was performed with the software found in the <a href="https://github.com/meli123meli/melina_genomeanalysis_paper1/wiki/Project-Plan"> Project Plan </a>.
 
 
@@ -22,8 +23,8 @@ The following script was run to obtain the final data: `07_genome_assembly.sh` .
 
 According to the student manual, the "Canu" software is a _de novo_ whole genome shotgun assembler, which is used primarily for longer reads. Here, PacBio reads were used as raw data input. They originated [?] No trimming was performed prior to the assembly run. The script created several output files, some content will be discussed below. Running this assembly software consists among others of the steps correction and trimming. The program provides an error rate output and information about the final contigs.
 
-### _Results and interpretation_
 
+### _Results and interpretation_
 Accessing the report file with `less Efacium_g_assembly_08-04-2022-try01.report` provides insights in the DNA assembly. The figures below show the upper and lower half of the histogram regarding the read size.
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168477175-35a28530-eb5a-4e0f-8f28-defd4079402d.png)
@@ -49,13 +50,12 @@ In order to check whether the assembled genome has sufficient quality for later 
 ### _Method "QUAST"_ 
 With the script `08_assembly_evaluation.sh` the program QUAST was run to perform the named assembly evaluation. The software takes the previous genome assembly .contigs.fasta file as an input, as well as a reference genome. The latter had been downloaded from NCBI and derived from the _Enterococcus faecium_ species, however it was not the exact same strain as used in the paper. QUAST produces among others a report.pdf file, which was downloaded and of which parts are shown and interpreted in the next section.
 
-### _Results and interpretation_
 
+### _Results and interpretation_
 According to the extrated table from report pdf (displayed below), there were 9 contigs in the assembly, compared to the genome assembly report, which claimed 8 contigs. The longest contig is with an approximate length of 2.7 mb not much shorter than the total genome length of ca. 3.1 mb length or the reference genome length of 2.9 mb. The N50 is the same value as the longest contig.
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168484034-cdf19de4-930b-4dc8-8b04-640b83815988.png)
 ![grafik](https://user-images.githubusercontent.com/98013948/168484055-6d976da3-11de-4488-b30d-9753a9190197.png)
-
 
 The report file compares among others the GC content of the assembled genome and the reference genome. From the table it looks like the GC content of assembled genome and reference genome are very similar (37.79 % vs 37.88 %). The GC contents could be more alike when looking at the figure below, though a certain dissimilarity could be due to the fact that the reference genome derived likely from a different _E. faecium_ strain.
 
@@ -64,8 +64,6 @@ The report file compares among others the GC content of the assembled genome and
 QUAST also found a few misassemblies, where the genome was either relocated, translocated or inverted. Again, this finding could be based on comparing to a different strain's genome. 
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168483659-c3a7e71f-7c8e-4061-b4d6-4673d89776ce.png)
-
-
 
 
 ## 3 Genome Annotation
@@ -97,14 +95,11 @@ Generally, the anntotation process seems reasonable enough to continue the next 
 To evaluate whether the assembled genome had a similar synteny as the reference genome, meaning for example whether longer sequence parts were inverted or not, a blast search and graphic comparison can be performed.
 
 ### _Method "Blastn" and "act"_ 
-
 THe method allows to compare the aligned genome with a reference genome from NCBI. The batch script `10_synteny_comparison.sh` and `10_synteny_comparison_02.sh` (different output formats respectively) were run: As a query, the .contig.fasta file from the assembled genome is used, the reference genome is used to create a database. Different output formats can be chosen. Blastn is part of BLAST, a "local alignment algorithm", with which here a nucleotide query, the assembled genome, is compared to a database, here the reference genome.
- 
 For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to the student manual, it is used to graphically compare two or more DNA sequences (from BLAST) pairwise with each other. Three files had to be chosen after the program had been started via module loading and `act`, `Efacium_g_assembly_08-04-2022-try01.contigs.fasta` and `GCF_009734005.1_ASM973400v2_genomic.fna` as the sequence files, `10_synteny_blast_27-04-2022_02.out` for the comparison. 
 
 
 ### _Results and interpretation_
-
 `less 10_synteny_blast_27-04-2022.out` gives the following output (output format 7):  
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168778593-0c4e7c2a-7799-49dc-a7e1-34e698d38900.png)
@@ -126,14 +121,6 @@ When filtering out smaller regions, the overall picture looks a bit more matchin
 
 Even though the genomes are ordered quite different in many parts, overall the sequences seems to be present in the reference genome. The change of order can be explained by the fact that the reference genome is likely from a different strain.
 
-### _Remaining Questions_
-
-* How relevant is the output format that you choose?
-* How do the resulting hits vary when you change the minimum e-value?
-* How is the alignment score calculated?
-* How important is the number of threads when you blast against a database, or against a particular sequence?
-
-
 ## 5 Reads Pre-processing
 
 When using other software than prokka, where a certain processing of the raw data input is part of the pipeline, DNA sequence read quality needs to be assessed. Subsequently, sequence parts of bad quality are trimmed away, followed by another step of quality assessment. This is important, as bad sequences from the start will be a problem even in later analysis.  
@@ -144,7 +131,6 @@ The student manual describes the software FastQC as a software one can use to in
 Trimmomatic is described by the student manual to be used to trim and crop data from Illumina and to remove adapters, and it is considered to be fast. One needs to keep in mind that the order of filter step settings put in the script matters. The script `12_Trimmomatic.sh` was run in this step.
 
 ### _Results and interpretation_
-
 In the following table, "F" stands for "forward", "R" for "reverse". The table only contains parts of the result files.  
 
 |   **Step**                        | **Before Trimming** | **After Trimming Paired** | **After Trimming Unpaired** |
@@ -168,9 +154,6 @@ When comparing the per base sequence quality, the forward sequence already had a
 The number of sequences is reduced from ca. 1.67 million in both strands to 1.59 million for the paired reads trimming, whereas for the unpaired the number was reduced by a much larger margin: For the forward strand, ca. 71.000 sequences remaind, whereas for the reverse strand it was only 432, which probably explains why the results for this one case are so different from the rest. I would assume, that the lack of many sequences leads to different contig and assembly results, and the lack of detecting many genes in the annotation would follow.
 Overall, trimming seemed more successful when using the paired reads, and lead to a more consistent result especially for the reverse strand. However the unpaired read process lead to lot of variation in the plots compared to the rest and should not be used in later analysis. Generally, I would have continued with the results of the paired reads trimming, but maybe would have dived deeper into further settings possible in the trimming to customize it better. 
 
-### _Remaining questions_
-* What do the LEADING, TRAILING and SLIDINGWINDOW options do?
-
 
 ## 6 RNA sequence alignment
 
@@ -186,23 +169,6 @@ BH stands here for "brain heart infusion broth" (BHI in the paper), it is suppos
 As a final output, 6 bam files were generated, from 3 biological replicates per condition. Bam files are binary and for the human eye unsuitable for visualization without further steps. Here, they will serve as input files for htseq in the next step.
 
 
-### _Remaining questions_
-
-* What percentage of your reads map back to your contigs? Why do you think that is?
-* What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
-* What percentage of reads map to genes?
-* How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
-* What do you interpret from your read coverage differences across the genome?
-* Do you see big differences between replicates?
-
-- What is the structure of a SAM file, and how does it relate to a BAM file?
-- What is the structure of vcf and bcf files?
-- How many SNPs and INDELs do you get?
-- How is the quality of those variants?
-- What is the difference between the variant quality, the mapping quality and the fastq quality?
-- How are these variants distributed along the genome?
-
-
 ## 7 Differential expression analysis - RNA
 
 With BWA, the RNA reads have been mapped to the reference genome - the assembled genome from the first step. 
@@ -212,7 +178,6 @@ To investigate the differential gene expression, the software htseq counts the p
 The created output files were downloaded. DESeq2 and dependent R-packages were installed, loaded, and the code found in `16_DESeq2_analysis.R` was used to investigate the log2fold change. Additionally, the five most upregulated and downregulated genes were noted.
 
 ### _Results and interpretation_
-
 Two conditions were compared - growth in human blood serum or broth.
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168802770-db48647b-68b8-48d3-99a5-f55c7b95a2a9.png)
@@ -241,25 +206,6 @@ The graphic below emphasizes that there is a large amount of genes whose express
 The graph above  shows that many genes are expressed differently between when the bacteria grows in BHI broth or human serum. Red dots indicate significant differences in gene expression, black dots insignificant differences.
 
 
-### _Remaining questions_
-- What is the distribution of the counts per gene? Are most genes expressed? How
-many counts would indicate that a gene is expressed?
-- In the metagenomics project, the data doesn’t offer enough statistical power for a
-differential expression analysis. Why not? What can you still tell from the data only
-from the read counts?
-- If your expression results differ from those in the published article, why could it be?
-- How do the different samples and replicates cluster together?
-- What effect and implications has the p-value selection in the expression results?
-- What is the q-value and how does it differ from the p-value? Which one should you
-use to determine if the result is statistically significant?
-- Do you need a normalization step? What would you normalize against? Does
-DESeq do it?
-- What would you do to increase the statistical power of your expression analysis?
-- In the metagenomics project, the data doesn’t offer enough statistical power for a
-differential expression analysis. Why not? What can you still tell from the data?
-
-
-
 # Additional Analysis
 
 As the paper had analyzed the gene expression of _E. faecium_ both by looking at RNA sequences and by checking the location of transposons in the genes, I thought it would be interesting to learn more about this "Tn-seq" method, to learn more about this concept, and to compare the results of both methods to each other.
@@ -270,7 +216,6 @@ As the paper had analyzed the gene expression of _E. faecium_ both by looking at
 The methods used are similar to what was described in section 6 and 7. ´The batch scripts `17_bwa_tn.sh` and `18_htseq_tn.sh` were run, the code in R studio is saved in the file `19_DESeq2_Tn.R`. Instead of using the RNA sequences as in step 6 and 7, the RNA sequences [processed as the following see paper]
 
 ### _Results and interpretation_
-
 In the table below, the results created in R studio with `19_DESeq2_Tn.R` are summarized. None of the differences in gene expression were significant, as only black dots are shown in the graphs and the log2FoldChange row reveals that p-values were either NA or too high. 
 
 | **Conditions** | **Serum and BHI**                                        | **Serum and HSerum** | 
@@ -282,6 +227,7 @@ In the table below, the results created in R studio with `19_DESeq2_Tn.R` are su
 An explanation for this could be maybe a lower amount of reads, thus higher p-values. The authors also used other methods.  
 
 Most of the (unsignificant) top up- and downregulated genes from the table above are listed as hypothetical proteins. One could search the sequences in a database to figure out if their function has been noted somewhere, however for now I focus on the few genes which were annotated in the results, (1) is condition BHI Serum, (2) is condition Serum Hserum:  
+
 | **Name in htseq**   | **Name from gff**                                 | **approximate log2FoldChange** | 
 |:-------------------:|:-------------------------------------------------:|:------------------------------:|
 | EFEADKAH_01144 (1)  | Ribosomal large subunit pseudouridine synthase B  |    23.04                       |
@@ -290,7 +236,7 @@ Most of the (unsignificant) top up- and downregulated genes from the table above
 | EFEADKAH_02513 (2)  | putative succinyl-diaminopimelate desuccinylase   |    21.94                       |
 | EFEADKAH_00235 (2)  | Protein YhgF                                      |    -8.84                       |
 
-
+Searching in UniProt (https://www.uniprot.org/) leads to the conclusion that the function of Ribosomal large subunit pseudouridine synthase B is to synthesize pseudouridine from uracile in ribosomal RNA. IS1595 family transposase ISCco3 might have some methyltransferase activity, putative succinyl-diaminopimelate desuccinylase in _Mycobacterium tuberculosis_ is involved in lysine synthesis and the Protein encoded by _YhgF_ likely in nucleic acid binding. It appears that there is no trend in these (unsignificant) findings.
 
 
 # Final Remarks and Conclusion
