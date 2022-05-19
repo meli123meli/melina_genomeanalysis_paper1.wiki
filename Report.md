@@ -205,16 +205,29 @@ With BWA, the RNA reads have been mapped to the reference genome - the assembled
 
 ### _Method "Htseq" and "DESeq2"_
 To investigate the differential gene expression, the software htseq counts the previously mapped RNA reads. The script `15_htseq.sh` was run: One of the inputs, the gff file, the annotated genome, needed to be adjusted, meaning the nucleotide sequence had to be removed. Indices for the previously created bam files were made and several parameters had to be set for the counting step. Among others, file specific features of the annotation file, such as forward and reverse strand, the bam format, and the fact that the bam files had been sorted by positions, had to be added to the script.  
-The created output files were downloaded. R-packages were installed 
+The created output files were downloaded. DESeq2 and dependent R-packages were installed, loaded, and the code found in `16_DESeq2_analysis.R` was used to investigate the log2fold change. Additionally, the five most upregulated and downregulated genes were noted.
 
 ### _Results and interpretation_
 
-Two conditions were compared - growth in human blood serum or 
-
+Two conditions were compared - growth in human blood serum or broth.
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168802770-db48647b-68b8-48d3-99a5-f55c7b95a2a9.png)
-
 ![grafik](https://user-images.githubusercontent.com/98013948/168802942-4f5fc479-db75-418b-a5ac-1b2c469e9fa2.png)
+
+The most up- and downregulated genes noted were searched for in the gff file and monitored in the table below:  
+
+| **Name in htseq** | **Name from gff**                                          | **approximate log2FoldChange** | 
+|:-----------------:|:----------------------------------------------------------:|:----------------------------:|
+| EFEADKAH_00588    | Phosphoribosylformylglycinamidine synthase subunit PurS    |         9.34         | 
+| EFEADKAH_00587    | Phosphoribosylformylglycinamidine synthase subunit PurQ  |         9.17             | 
+| EFEADKAH_00589    | Phosphoribosylaminoimidazole-succinocarboxamide synthase | 9.00  |
+| EFEADKAH_00586    | Phosphoribosylformylglycinamidine synthase subunit PurL  |  8.92 |
+| EFEADKAH_00585    | Amidophosphoribosyltransferase | 8.79 |
+
+
+
+
+
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168803463-930fdd7b-4f7d-4d59-b5f3-f9ff36549e41.png)
 
