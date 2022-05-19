@@ -64,7 +64,7 @@ QUAST also found a few misassemblies, where the genome was either relocated, tra
 
 
 
-## 3 Assembly Evaluation
+## 3 Genome Annotation
 
 After the genome assembly had been checked and considered sufficient, in a next step, the genome was annotated by usage of the software "Prokka".
 
