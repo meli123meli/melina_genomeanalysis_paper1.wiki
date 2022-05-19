@@ -261,7 +261,7 @@ As the paper had analyzed the gene expression of _E. faecium_ both by looking at
 ## 8 Transposon analysis
 
 ### _Method "BWA" and "samtools" and "Htseq" and "DESeq2"_
-The methods used are similar to what was described in section 6 and 7. ´The batch scripts `17_bwa_tn.sh` and `18_htseq_tn.sh` were run, the code in R studio is saved in the file `[19_DESeq2_Tn.R](https://github.com/meli123meli/melina_genomeanalysis_paper1/blob/main/codeclean/19_DESeq2_Tn.R)`.
+The methods used are similar to what was described in section 6 and 7. ´The batch scripts `17_bwa_tn.sh` and `18_htseq_tn.sh` were run, the code in R studio is saved in the file `19_DESeq2_Tn.R`. Instead of using the RNA sequences as in step 6 and 7, the RNA sequences [processed as the following see paper]
 
 
 
