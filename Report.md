@@ -176,10 +176,10 @@ For answering the question of this work, which genes might have contributed to a
 With BWA, sequences can be mapped against a reference (assembled) genome, assuming no introns are in the sequences (student manual). Thus, it is suitable for the bacteria sequences of this project. The script `14_bwa.sh` was run:  
 In a first step, an index file for the assembled genome was created. RNA sequences from two different conditions, "BH" and "Serum" (trim-paired), were used, with three biological replicates, and a forward and reverse file per each replicate, thus it was 12 files as input.  
 After running BWA on the input, subsequently, each sam file was sorted via samtools, as sam files are very large, and bam files were created.  
-BH stands here for "brain heart infusion broth" (BHI in the paper), it is supposed to provide an optimal growing condition for the bacteria. "Serum" is the human blood serum, in which _E. faecium_ can survive even though conditions are not optimal in many regards.
+BH stands here for "brain heart infusion broth" (BHI in the paper), it is supposed to provide an optimal growing condition for the bacteria. "Serum" is the human blood serum, in which _E. faecium_ can survive even though conditions are not optimal in many regards. The idea is to find out differences in the gene expression between bacteria of the two conditions.
 
 ### _Results and interpretation_
-As a final output, 6 bam files were generated, from 3 biological replicates per condition. 
+As a final output, 6 bam files were generated, from 3 biological replicates per condition. Bam files are binary and for the human eye unsuitable for visualization without further steps. 
 
 
 ### _Remaining questions_
