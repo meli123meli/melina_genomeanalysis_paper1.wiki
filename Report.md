@@ -126,8 +126,8 @@ When using other software than prokka, where a certain processing of the raw dat
 As the software prokka had been used - with long PacBio reads as input data - trimming was not needed. However, to practice this essential step of input data preparation, the steps of quality assessment, trimming and another quality assessment were practiced with Illumina reads of the same bacteria organism.
 
 ### _Method "FastQC" and "Trimmomatic"_
-The student manual describes the software FastQC as a software one can use to investigate the quality of short reads which originate from high throughput sequencing, with an output report file for visualization of different quality aspects. Here, different components of the output report are displayed in a table and discussed.  
-Trimmomatic is described by the student manual to be used to trim and crop data from Illumina and to remove adapters, and it is considered to be fast. One needs to keep in mind that the order of filter step settings put in the script matters.
+The student manual describes the software FastQC as a software one can use to investigate the quality of short reads which originate from high throughput sequencing, with an output report file for visualization of different quality aspects. Here, different components of the output report are displayed in a table and discussed. The scripts `11_FastQC_bef-trim.sh` and `13_FastQC_after_trim.sh` were ran, the first before trimming, the latter after trimming.
+Trimmomatic is described by the student manual to be used to trim and crop data from Illumina and to remove adapters, and it is considered to be fast. One needs to keep in mind that the order of filter step settings put in the script matters. The script `12_Trimmomatic.sh` was run in this step.
 
 ### _Results and interpretation_
 
