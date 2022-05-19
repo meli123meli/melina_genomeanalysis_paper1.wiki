@@ -279,7 +279,14 @@ In the table below, the results created in R studio with `19_DESeq2_Tn.R` are su
 | **log2FoldChange** |![grafik](https://user-images.githubusercontent.com/98013948/169364917-607e252e-e6d4-4370-862b-95cd6638ba3b.png) ![grafik](https://user-images.githubusercontent.com/98013948/169365449-5e277917-d3ed-4151-80a6-271909abca9d.png) |  ![grafik](https://user-images.githubusercontent.com/98013948/168805073-ac061ef1-6a30-4c00-9d61-3dc3dc530aed.png) ![grafik](https://user-images.githubusercontent.com/98013948/168805151-81b0eab5-b1b6-4507-a02d-60ee99990618.png)  | 
 | **Graph** | ![grafik](https://user-images.githubusercontent.com/98013948/168804200-713d5639-96b3-4099-a970-17fe1aa67772.png) |![grafik](https://user-images.githubusercontent.com/98013948/168804444-8c1fc282-3261-43c7-b465-eac591f723d7.png)  |
 
-An explanation for this could be maybe a lower amount of reads, thus higher p-values. The authors also used other methods.
+An explanation for this could be maybe a lower amount of reads, thus higher p-values. The authors also used other methods.  
+
+Most of the (unsignificant) top up- and downregulated genes from the table above are listed as hypothetical proteins. One could search the sequences in a database to figure out if their function has been noted somewhere, however for now I focus on the few genes which were annotated in the results, (1) is condition BHI Serum, (2) is condition Serum Hserum:  
+| **Name in htseq** | **Name from gff**                                        | **approximate log2FoldChange** | 
+|:-----------------:|:--------------------------------------------------------:|:------------------------------:|
+| EFEADKAH_01144    | Ribosomal large subunit pseudouridine synthase B         |    3.61 |
+| 
+
 
 
 # Final Remarks and Conclusion
