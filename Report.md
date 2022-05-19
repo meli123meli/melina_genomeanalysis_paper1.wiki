@@ -147,7 +147,7 @@ As visible in the table above, the sequence length is reduced in all trimming co
 |   **Before Trimming R**          | **After Trimming Paired R** |  **After Trimming Unpaired R** |
 |:--------------------------------:|:---------------------------:|:------------------------------:|
 |![grafik](https://user-images.githubusercontent.com/98013948/169250601-afa916b3-7589-4c0e-941a-72b42cc473cd.png)| 
-![grafik](https://user-images.githubusercontent.com/98013948/169250717-1b02af22-e7dd-4abc-bb92-ec7de87acf37.png |
+![grafik](https://user-images.githubusercontent.com/98013948/169251181-8f2da12b-93bd-4a34-ae02-e16e2ede2831.png) |
 ![grafik](https://user-images.githubusercontent.com/98013948/169250884-51e01e55-a20c-4028-ac7b-03d9eb92e558.png) |
                  
 
