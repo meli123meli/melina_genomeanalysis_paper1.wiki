@@ -179,7 +179,7 @@ After running BWA on the input, subsequently, each sam file was sorted via samto
 BH stands here for "brain heart infusion broth" (BHI in the paper), it is supposed to provide an optimal growing condition for the bacteria. "Serum" is the human blood serum, in which _E. faecium_ can survive even though conditions are not optimal in many regards. The idea is to find out differences in the gene expression between bacteria of the two conditions.
 
 ### _Results_
-As a final output, 6 bam files were generated, from 3 biological replicates per condition. Bam files are binary and for the human eye unsuitable for visualization without further steps. They serve as input files for htseq.
+As a final output, 6 bam files were generated, from 3 biological replicates per condition. Bam files are binary and for the human eye unsuitable for visualization without further steps. Here, they will serve as input files for htseq in the next step.
 
 
 ### _Remaining questions_
