@@ -200,20 +200,17 @@ As a final output, 6 bam files were generated, from 3 biological replicates per 
 
 
 ## 7 Differential expression analysis - RNA
-"HTSeq is a Python package that will be used for counting reads that map on
-genomic features.- BAM alignment files must be previously sorted by position
-- The features file (.gff) must not contain nucleotide sequences. You might
-need to manually remove them to use this tool."
+
 With BWA, the RNA reads have been mapped to the reference genome - the assembled genome from the first step. 
 
 ### _Method "Htseq" and "DESeq2"_
-To investigate the differential gene expression, the software htseq counts the previously mapped RNA reads. The script `15_htseq.sh` was run: One of the inputs, the gff file, the annotated genome, needed to be adjusted, meaning the nucleotide sequence had to be removed. Indices for the previously created bam files were made and several parameters had to be set for the counting step. Among others, file specific features of the annotation file, such as forward and reverse strand, the bam format and the fact that the bam files had been sorted by positions, had to be added to the script.
-
-
-Two conditions were compared - growth in 
-
+To investigate the differential gene expression, the software htseq counts the previously mapped RNA reads. The script `15_htseq.sh` was run: One of the inputs, the gff file, the annotated genome, needed to be adjusted, meaning the nucleotide sequence had to be removed. Indices for the previously created bam files were made and several parameters had to be set for the counting step. Among others, file specific features of the annotation file, such as forward and reverse strand, the bam format, and the fact that the bam files had been sorted by positions, had to be added to the script.  
+The created output files were downloaded. R-packages were installed 
 
 ### _Results and interpretation_
+
+Two conditions were compared - growth in human blood serum or 
+
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168802770-db48647b-68b8-48d3-99a5-f55c7b95a2a9.png)
 
