@@ -94,7 +94,8 @@ To evaluate whether the assembled genome had a similar synteny as the reference 
 
 ### _Method "Blastn" and "act"_ 
 
-THe method allows to compare the aligned genome with a reference genome from NCBI. The batch script `10_synteny_comparison.sh` and `10_synteny_comparison_02.sh` (different output formats respectively) were run: As a query, the .contig.fasta file from the assembled genome is used, the reference genome is used to create a database. Different output formats can be chosen.  
+THe method allows to compare the aligned genome with a reference genome from NCBI. The batch script `10_synteny_comparison.sh` and `10_synteny_comparison_02.sh` (different output formats respectively) were run: As a query, the .contig.fasta file from the assembled genome is used, the reference genome is used to create a database. Different output formats can be chosen. Blastn is part of BLAST, a "local alignment algorithm", with which here a nucleotide query, the assembled genome, is compared to a database, here the reference genome.
+ 
 For visualization, the "Artemis Comparison Tool (ACT)" can be used. According to the student manual, it is used to graphically compare two or more DNA sequences (from BLAST) pairwise with each other. Three files had to be chosen after the program had been started via module loading and `act`, `Efacium_g_assembly_08-04-2022-try01.contigs.fasta` and `GCF_009734005.1_ASM973400v2_genomic.fna` as the sequence files, [`10_synteny_comparison_02.sh`no] `10_synteny_blast_27-04-2022_02.out` for the comparison. 
 
 
@@ -118,6 +119,13 @@ In a second step of synteny comparison, the self-assembled genome and the refere
 When filtering out smaller regions, the overall picture looks a bit more matching between the two genomes.
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168818115-2a890412-77bd-413b-ab99-912b4eac4738.png)
+
+### _Reaminaing Questions_
+
+* How relevant is the output format that you choose?
+* How do the resulting hits vary when you change the minimum e-value?
+* How is the alignment score calculated?
+* How important is the number of threads when you blast against a database, or against a particular sequence?
 
 
 ## 5 Reads Pre-processing
