@@ -151,8 +151,11 @@ In the following table, "F" stands for "forward", "R" for "reverse". The table o
 As visible in the table above, the sequence length is reduced in all trimming conditions. The sequence length distribution changed. Before the trimming, sequences had a length of 90, after trimming some previously longer sequences were shortened.  
 The GC content remained unchanged, as expected, with the exception of the trimmed unpaired result (R), were the GC content was reduced by 2 %. The per sequence GC content curve also looks less smooth in that case.  
 When comparing the per base sequence quality, the forward sequence already had a good quality before trimming in contrast to the reverse sequence, where the quality was lower in the later reads. Trimming with paired reads reduced the variance in both strands, and increased the quality for the reverse strand reads. However, the unpaired reads trimming reduced quality of the already good forward reads, whereas it improved the later reads quality of the reverse strand.  
-Overall, trimming seemed more successful when using the paired reads, and lead to a more consistent result especially for the reverse strand, where the unpaired read process lead to lot of variation in the plots compared to the rest.
+The number of sequences is reduced from ca. 1.67 million in both strands to 1.59 million for the paired reads trimming, whereas for the unpaired the number was reduced by a much larger margin: For the forward strand, ca. 71.000 sequences remaind, whereas for the reverse strand it was only 432, which probably explains why the results for this one case are so different from the rest. I would assume, that the lack of many sequences leads to different contig and assembly results, and the lack of detecting many genes in the annotation would follow.
+Overall, trimming seemed more successful when using the paired reads, and lead to a more consistent result especially for the reverse strand. However the unpaired read process lead to lot of variation in the plots compared to the rest and should not be used in later analysis. Generally, I would have continued with the results of the paired reads trimming, but maybe would have dived deeper into further settings possible in the trimming to customize it better. 
 
+### _Remaining questions_
+What do the LEADING, TRAILING and SLIDINGWINDOW options do?
 
 
 ## 6 RNA sequence alignment
