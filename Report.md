@@ -21,7 +21,7 @@ As a first step to understand the adaptation mechanism of _E. faecium_ to the hu
 ### _Method "Canu"_
 The following script was run to obtain the final data: `07_genome_assembly.sh` .
 
-According to the student manual, the "Canu" software is a _de novo_ whole genome shotgun assembler, which is used primarily for longer reads. Here, PacBio reads were used as raw data input. They originated [?] No trimming was performed prior to the assembly run. The script created several output files, some content will be discussed below. Running this assembly software consists among others of the steps correction and trimming. The program provides an error rate output and information about the final contigs.
+According to the student manual, the "Canu" software is a _de novo_ whole genome shotgun assembler, which is used primarily for longer reads. Here, PacBio reads were used as raw data input (see the paper for more information). No trimming was performed prior to the assembly run. The script created several output files, some content will be discussed below. Running this assembly software consists among others of the steps correction and trimming. The program provides an error rate output and information about the final contigs.
 
 
 ### _Results and interpretation_
@@ -36,11 +36,11 @@ Running of the canu software also includes a trimming step as visible in the fig
 ![grafik](https://user-images.githubusercontent.com/98013948/168478406-ebd4e8d3-427b-44fb-921d-6dc7e81264f8.png)
 ![grafik](https://user-images.githubusercontent.com/98013948/168478443-8673894e-5230-4967-a663-a0d25ff83fa1.png)
 
-Mainly reads of medium length were trimmed. In the end, the program had created 8 contigs, see figure below.
+Mainly reads of medium length were trimmed. In the end, the program had created 8 contigs, see the figure below.
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168478942-5504f715-6690-4d86-a677-ea1119f811d9.png)
 
-The total length is with slightly above 3 mega base pairs similar to the reference genome from the paper. 
+The total length is with slightly above 3 mega base pairs similarly large as the reference genome from the paper. 
 
 
 ## 2 Assembly Evaluation
