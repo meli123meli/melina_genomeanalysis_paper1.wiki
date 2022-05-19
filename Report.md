@@ -142,8 +142,13 @@ In the following table, "F" stands for "forward", "R" for "reverse".
 | **Per base sequence quality F**  |![grafik](https://user-images.githubusercontent.com/98013948/169040759-29e8df52-2c6d-43ba-a195-4c026dee9c7d.png)  |  ![grafik](https://user-images.githubusercontent.com/98013948/169043000-0d962c10-9217-4d5a-bfe4-d2568fabd512.png)  | ![grafik](https://user-images.githubusercontent.com/98013948/169043590-c8443c32-824d-471e-8820-a4c60c2de398.png) |  
 | **Per base sequence quality R**  | ![grafik](https://user-images.githubusercontent.com/98013948/169045784-c7977d3c-4e2e-4571-a80f-864f9a2a84c8.png) | ![grafik](https://user-images.githubusercontent.com/98013948/169046028-89f5c3fa-d59f-46ca-a09f-1888c6d41938.png) | ![grafik](https://user-images.githubusercontent.com/98013948/169046312-696b326c-c012-4070-8801-f2452cf03f9c.png)|
  
-As visible in the table, 
+As visible in the table above, the sequence length is reduced in all trimming conditions. In the graphics below are examples of before and after trimming for the sequence length distribution of the reverse strand:
 
+|   **Before Trimming R**          | **After Trimming Paired R** |  **After Trimming Unpaired R** |
+|:--------------------------------:|:---------------------------:|:------------------------------:|
+|![grafik](https://user-images.githubusercontent.com/98013948/169250601-afa916b3-7589-4c0e-941a-72b42cc473cd.png)| 
+![grafik](https://user-images.githubusercontent.com/98013948/169250717-1b02af22-e7dd-4abc-bb92-ec7de87acf37.png |
+![grafik](https://user-images.githubusercontent.com/98013948/169250884-51e01e55-a20c-4028-ac7b-03d9eb92e558.png) |
                  
 
 
