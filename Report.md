@@ -175,7 +175,7 @@ For answering the question of this work, which genes might have contributed to a
 ### _Method "bwa" and "samtools"_
 With BWA, sequences can be mapped against a reference (assembled) genome, assuming no introns are in the sequences (student manual). Thus, it is suitable for the bacteria sequences of this project. The script `14_bwa.sh` was run:  
 In a first step, an index file for the assembled genome was created. RNA sequences from two different conditions, "BH" and "Serum" (trim-paired), were used, with three biological replicates, and a forward and reverse file per each replicate, thus it was 12 files as input.  
-After running BWA on the input, subsequently, each sam file was sorted via samtools, as sam files are very large, and bam files were created.  
+After running BWA on the input, subsequently, each sam file was sorted via samtools by position, and as sam files are very large, bam files were created.  
 BH stands here for "brain heart infusion broth" (BHI in the paper), it is supposed to provide an optimal growing condition for the bacteria. "Serum" is the human blood serum, in which _E. faecium_ can survive even though conditions are not optimal in many regards. The idea is to find out differences in the gene expression between bacteria of the two conditions.
 
 ### _Results_
@@ -200,11 +200,18 @@ As a final output, 6 bam files were generated, from 3 biological replicates per 
 
 
 ## 7 Differential expression analysis - RNA
+"HTSeq is a Python package that will be used for counting reads that map on
+genomic features.- BAM alignment files must be previously sorted by position
+- The features file (.gff) must not contain nucleotide sequences. You might
+need to manually remove them to use this tool."
+With BWA, the RNA reads have been mapped to the reference genome - the assembled genome from the first step. 
 
 ### _Method "Htseq" and "DESeq2"_
+To investigate the differential gene expression, the software htseq counts the previously mapped RNA reads. The script `15_htseq.sh` was run: One of the inputs, the gff file, the annotated genome, needed to be adjusted, meaning the nucleotide sequence had to be removed. Indices for the previously created bam files were made and several parameters had to be set for the counting step. Among others, file specific features of the annotation file, such as forward and reverse strand, the bam format and the fact that the bam files had been sorted by positions, had to be added to the script.
+
 
 Two conditions were compared - growth in 
-`15_htseq.sh`
+
 
 ### _Results and interpretation_
 
@@ -213,6 +220,25 @@ Two conditions were compared - growth in
 ![grafik](https://user-images.githubusercontent.com/98013948/168802942-4f5fc479-db75-418b-a5ac-1b2c469e9fa2.png)
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168803463-930fdd7b-4f7d-4d59-b5f3-f9ff36549e41.png)
+
+
+### _Remaining questions_
+- What is the distribution of the counts per gene? Are most genes expressed? How
+many counts would indicate that a gene is expressed?
+- In the metagenomics project, the data doesn’t offer enough statistical power for a
+differential expression analysis. Why not? What can you still tell from the data only
+from the read counts?
+- If your expression results differ from those in the published article, why could it be?
+- How do the different samples and replicates cluster together?
+- What effect and implications has the p-value selection in the expression results?
+- What is the q-value and how does it differ from the p-value? Which one should you
+use to determine if the result is statistically significant?
+- Do you need a normalization step? What would you normalize against? Does
+DESeq do it?
+- What would you do to increase the statistical power of your expression analysis?
+- In the metagenomics project, the data doesn’t offer enough statistical power for a
+differential expression analysis. Why not? What can you still tell from the data?
+
 
 
 # Additional Analysis
