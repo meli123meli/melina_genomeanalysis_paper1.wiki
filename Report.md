@@ -229,8 +229,8 @@ The most up- and downregulated genes noted were searched for in the gff file and
 | EFEADKAH_00194    | PTS system fructose-specific EIIABC component            |        -5.50                   |
 | EFEADKAH_00837    | 3-oxoacyl-[acyl-carrier-protein] reductase FabG          |        -5.49                   |
 
-All the gene up- or downregulation is significant. It appears that - similar to the findings in the paper - most of the shown upregulated genes are involved in purine biosynthesis (search the named upper gene names in UniProt https://www.uniprot.org/ ), apparently PurS, PurL and PurQ are interacting. The downregulated gene Tagatose-6-phosphate kinase is involved in carbohydrate metabolism, Acyl carrier protein for example in fatty acid synthesis.  
-The graphic below emphasizes that there is a large amount of genes whose expression patterns change depending on the growing condition of the bacteria. For future studies, it would be interesting to filter more than just the top five and lowest five genes, and additionally see which families they belong to and if there are any further trends.  
+All the gene up- or downregulations shown in the table (and red dots in figure below) are significant. It appears that - similar to the findings in the paper - most of the shown upregulated genes are involved in purine biosynthesis (search the named upper gene names in UniProt https://www.uniprot.org/ ), apparently PurS, PurL and PurQ are interacting with each other. The downregulated gene Tagatose-6-phosphate kinase is involved in carbohydrate metabolism, the Acyl carrier protein is involved for example in fatty acid synthesis.  
+The graphic below emphasizes that there is a large amount of genes whose expression patterns change depending on the growing condition of the bacteria. For future studies, it would be interesting to filter more than just the top five and lowest five genes, and additionally see which families they belong to and if there are any further trends. 
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168803463-930fdd7b-4f7d-4d59-b5f3-f9ff36549e41.png)
 
@@ -256,12 +256,12 @@ differential expression analysis. Why not? What can you still tell from the data
 
 # Additional Analysis
 
-As the paper had analyzed the gene expression of _E. faecium_ both by looking at RNA and transposons, I thought it would be interesting to learn more about this "Tn-seq", both to get to know to the idea, and to compare the results of both methods to each other.
+As the paper had analyzed the gene expression of _E. faecium_ both by looking at RNA sequences and by checking the location of transposons in the genes, I thought it would be interesting to learn more about this "Tn-seq" method, to learn more about this concept, and to compare the results of both methods to each other.
 
 ## 8 Transposon analysis
 
 ### _Method "BWA" and "samtools" and "Htseq" and "DESeq2"_
-The methods used are similar to what was described in section 6 and 7. ´The batch scripts `17_bwa_tn.sh` and `18_htseq_tn.sh` were run.
+The methods used are similar to what was described in section 6 and 7. ´The batch scripts `17_bwa_tn.sh` and `18_htseq_tn.sh` were run, the code in R studio is saved in the file `[19_DESeq2_Tn.R](https://github.com/meli123meli/melina_genomeanalysis_paper1/blob/main/codeclean/19_DESeq2_Tn.R)`.
 
 
 
