@@ -238,6 +238,8 @@ The graphic below emphasizes that there is a large amount of genes whose express
 
 ![grafik](https://user-images.githubusercontent.com/98013948/168803463-930fdd7b-4f7d-4d59-b5f3-f9ff36549e41.png)
 
+The graph above  shows that many genes are expressed differently between when the bacteria grows in BHI broth or human serum. Red dots indicate significant differences in gene expression, black dots insignificant differences.
+
 
 ### _Remaining questions_
 - What is the distribution of the counts per gene? Are most genes expressed? How
@@ -267,9 +269,9 @@ As the paper had analyzed the gene expression of _E. faecium_ both by looking at
 ### _Method "BWA" and "samtools" and "Htseq" and "DESeq2"_
 The methods used are similar to what was described in section 6 and 7. ´The batch scripts `17_bwa_tn.sh` and `18_htseq_tn.sh` were run, the code in R studio is saved in the file `19_DESeq2_Tn.R`. Instead of using the RNA sequences as in step 6 and 7, the RNA sequences [processed as the following see paper]
 
-
-
 ### _Results and interpretation_
+
+In the table below, the results created in R studio with `19_DESeq2_Tn.R` are summarized. None of the differences in gene expression were significant, as only black dots are shown in the graphs and the log2FoldChange row reveals that p-values were either NA or too high. 
 
 | **Conditions** | **Serum and BHI**                                        | **Serum and HSerum** | 
 |:-----------------:|:--------------------------------------------------------:|:------------------------------:|
@@ -277,7 +279,11 @@ The methods used are similar to what was described in section 6 and 7. ´The bat
 | **log2FoldChange** |![grafik](https://user-images.githubusercontent.com/98013948/169364917-607e252e-e6d4-4370-862b-95cd6638ba3b.png) ![grafik](https://user-images.githubusercontent.com/98013948/169365449-5e277917-d3ed-4151-80a6-271909abca9d.png) |  ![grafik](https://user-images.githubusercontent.com/98013948/168805073-ac061ef1-6a30-4c00-9d61-3dc3dc530aed.png) ![grafik](https://user-images.githubusercontent.com/98013948/168805151-81b0eab5-b1b6-4507-a02d-60ee99990618.png)  | 
 | **Graph** | ![grafik](https://user-images.githubusercontent.com/98013948/168804200-713d5639-96b3-4099-a970-17fe1aa67772.png) |![grafik](https://user-images.githubusercontent.com/98013948/168804444-8c1fc282-3261-43c7-b465-eac591f723d7.png)  |
 
+An explanation for this could be maybe a lower amount of reads, thus higher p-values. The authors also used other methods.
 
+
+# Final Remarks and Conclusion
+The RNA expression analysis lead to similar conclusions as the paper, such as that genes involved in metabolism and purine synthesis play a role in the adaptation of _Enterococcus faecium_ to the human serum. 
 
 
 
