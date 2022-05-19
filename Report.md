@@ -292,6 +292,7 @@ Most of the (unsignificant) top up- and downregulated genes from the table above
 
 
 
+
 # Final Remarks and Conclusion
 The RNA expression analysis lead to similar conclusions as the paper, such as that genes involved in metabolism and purine synthesis play a role in the adaptation of _Enterococcus faecium_ to the human serum. 
 
