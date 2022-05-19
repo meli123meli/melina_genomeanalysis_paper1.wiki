@@ -241,7 +241,7 @@ Most of the (unsignificant) top up- and downregulated genes from the table above
 Searching in UniProt (https://www.uniprot.org/) leads to the conclusion that the function of Ribosomal large subunit pseudouridine synthase B is to synthesize pseudouridine from uracile in ribosomal RNA. IS1595 family transposase ISCco3 might have some methyltransferase activity, putative succinyl-diaminopimelate desuccinylase in _Mycobacterium tuberculosis_ is involved in lysine synthesis and the Protein encoded by _YhgF_ likely in nucleic acid binding. It appears that there is no trend in these (unsignificant) findings. One could consider a different method for data analysis.
 
 
-# Final Remarks and Conclusion
+# Conclusion
 The RNA expression analysis lead to similar conclusions as the paper, such as that genes involved in metabolism and purine synthesis play a role in the adaptation of _Enterococcus faecium_ to the human serum. 
 
 
